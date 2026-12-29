@@ -1,0 +1,4855 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "4dc7cc5f-6036-4f3e-8dbd-1a7ecebd0b80")
+	(paper "A3")
+	(title_block
+		(title "FPGA + Dual-ADC RF-DSP Subsystem (iCE40UP5K-SG48I + 2x ADC08100CIMTC/NOPB)")
+		(rev "A")
+		(company "Nexus Probe v3 (merged 3-processor redesign)")
+	)
+	(lib_symbols
+		(symbol "Connector:TestPoint"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.762)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "TP"
+				(at 0 6.858 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "TestPoint"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 5.08 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 5.08 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "test point"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "test point tp"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Pin* Test*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "TestPoint_0_1"
+				(circle
+					(center 0 3.302)
+					(radius 0.762)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "TestPoint_1_1"
+				(pin passive line
+					(at 0 0 90)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Device:R"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "R"
+				(at 2.032 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "R"
+				(at 0 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at -1.778 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Resistor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "R res resistor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "R_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "R_0_1"
+				(rectangle
+					(start -1.016 -2.54)
+					(end 1.016 2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "R_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "nexus_custom:ADC08100CIMTC-NOPB"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U29"
+				(at -8.89 20.32 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "ADC08100CIMTC/NOPB"
+				(at -8.89 17.78 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" "Package_SO:TSSOP-24_4.4x7.8mm_P0.65mm"
+				(at 0 22.86 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.ti.com/lit/gpn/adc08100"
+				(at 0 22.86 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "TI 8-bit 100MSPS flash ADC, parallel CMOS output - FPGA-fed ADC front-end (new addition, not in original v2 design)"
+				(at 0 22.86 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "MPN" "ADC08100CIMTC/NOPB"
+				(at 0 22.86 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "ADC08100CIMTC-NOPB_0_1"
+				(rectangle
+					(start -7.62 16.51)
+					(end 7.62 -16.51)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "ADC08100CIMTC-NOPB_1_1"
+				(pin power_in line
+					(at -12.7 16.51 0)
+					(length 5.08)
+					(name "VA"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -12.7 13.97 0)
+					(length 5.08)
+					(name "AGND"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -12.7 11.43 0)
+					(length 5.08)
+					(name "VRT"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -12.7 8.89 0)
+					(length 5.08)
+					(name "VA"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -12.7 6.35 0)
+					(length 5.08)
+					(name "AGND"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -12.7 3.81 0)
+					(length 5.08)
+					(name "VIN"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -12.7 1.27 0)
+					(length 5.08)
+					(name "VIN_GND"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -12.7 -1.27 0)
+					(length 5.08)
+					(name "AGND"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -12.7 -3.81 0)
+					(length 5.08)
+					(name "VRM"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "9"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -12.7 -6.35 0)
+					(length 5.08)
+					(name "VRB"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "10"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -12.7 -8.89 0)
+					(length 5.08)
+					(name "AGND"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "11"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -12.7 -11.43 0)
+					(length 5.08)
+					(name "VA"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "12"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 12.7 16.51 180)
+					(length 5.08)
+					(name "D0"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "13"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 12.7 13.97 180)
+					(length 5.08)
+					(name "D1"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "14"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 12.7 11.43 180)
+					(length 5.08)
+					(name "D2"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "15"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 12.7 8.89 180)
+					(length 5.08)
+					(name "D3"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "16"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -12.7 -13.97 0)
+					(length 5.08)
+					(name "DR_GND"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "17"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -12.7 -16.51 0)
+					(length 5.08)
+					(name "DR_VD"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "18"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 12.7 6.35 180)
+					(length 5.08)
+					(name "D4"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "19"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 12.7 3.81 180)
+					(length 5.08)
+					(name "D5"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "20"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 12.7 1.27 180)
+					(length 5.08)
+					(name "D6"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "21"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 12.7 -1.27 180)
+					(length 5.08)
+					(name "D7"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "22"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 12.7 -3.81 180)
+					(length 5.08)
+					(name "PD"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "23"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 12.7 -6.35 180)
+					(length 5.08)
+					(name "CLK"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "24"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "nexus_custom:ICE40UP5K-SG48I"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U28"
+				(at -8.89 35.56 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "ICE40UP5K-SG48I"
+				(at -8.89 33.02 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" "Package_DFN_QFN:QFN-48-1EP_7x7mm_P0.5mm_EP5.15x5.15mm"
+				(at 0 38.1 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.latticesemi.com/view_document?document_id=47955"
+				(at 0 38.1 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Lattice iCE40 UltraPlus FPGA, 5280 LUT, SPI-configurable, 48-QFN - RF/SDR front-end co-processor for ADC capture (new addition, not in original v2 design)"
+				(at 0 38.1 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "MPN" "ICE40UP5K-SG48I"
+				(at 0 38.1 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "ICE40UP5K-SG48I_0_1"
+				(rectangle
+					(start -7.62 31.75)
+					(end 7.62 -31.75)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "ICE40UP5K-SG48I_1_1"
+				(pin power_in line
+					(at -12.7 31.75 0)
+					(length 5.08)
+					(name "VCCIO_2"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -12.7 -1.27 0)
+					(length 5.08)
+					(name "IOB_6a"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -12.7 -3.81 0)
+					(length 5.08)
+					(name "IOB_9b"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -12.7 -6.35 0)
+					(length 5.08)
+					(name "IOB_8a"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -12.7 29.21 0)
+					(length 5.08)
+					(name "VCC"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -12.7 -8.89 0)
+					(length 5.08)
+					(name "IOB_13b"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin open_collector line
+					(at -12.7 26.67 0)
+					(length 5.08)
+					(name "CDONE"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -12.7 24.13 0)
+					(length 5.08)
+					(name "CRESET_B"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -12.7 -11.43 0)
+					(length 5.08)
+					(name "IOB_16a"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "9"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -12.7 -13.97 0)
+					(length 5.08)
+					(name "IOB_18a"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "10"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -12.7 -16.51 0)
+					(length 5.08)
+					(name "IOB_20a"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "11"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -12.7 -19.05 0)
+					(length 5.08)
+					(name "IOB_22a"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "12"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -12.7 -21.59 0)
+					(length 5.08)
+					(name "IOB_24a"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "13"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin tri_state line
+					(at -12.7 21.59 0)
+					(length 5.08)
+					(name "IOB_32a_SPI_SO"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "14"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -12.7 19.05 0)
+					(length 5.08)
+					(name "IOB_34a_SPI_SCK"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "15"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -12.7 16.51 0)
+					(length 5.08)
+					(name "IOB_35b_SPI_SS"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "16"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -12.7 13.97 0)
+					(length 5.08)
+					(name "IOB_33b_SPI_SI"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "17"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -12.7 -24.13 0)
+					(length 5.08)
+					(name "IOB_31b"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "18"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 12.7 31.75 180)
+					(length 5.08)
+					(name "IOB_29b"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "19"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 12.7 29.21 180)
+					(length 5.08)
+					(name "IOB_25b_G3"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "20"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 12.7 26.67 180)
+					(length 5.08)
+					(name "IOB_23b"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "21"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -12.7 11.43 0)
+					(length 5.08)
+					(name "VCCIO_1"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "22"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 12.7 24.13 180)
+					(length 5.08)
+					(name "IOT_37a"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "23"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -12.7 8.89 0)
+					(length 5.08)
+					(name "VPP_2V5"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "24"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 12.7 21.59 180)
+					(length 5.08)
+					(name "IOT_36b"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "25"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 12.7 19.05 180)
+					(length 5.08)
+					(name "IOT_39a"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "26"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 12.7 16.51 180)
+					(length 5.08)
+					(name "IOT_38b"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "27"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 12.7 13.97 180)
+					(length 5.08)
+					(name "IOT_41a"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "28"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -12.7 6.35 0)
+					(length 5.08)
+					(name "VCCPLL"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "29"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 12.7 11.43 180)
+					(length 5.08)
+					(name "IO_SPARE"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "30"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 12.7 8.89 180)
+					(length 5.08)
+					(name "IOT_42b"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "31"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 12.7 6.35 180)
+					(length 5.08)
+					(name "IOT_43a"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "32"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -12.7 3.81 0)
+					(length 5.08)
+					(name "VCCIO_0"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "33"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 12.7 3.81 180)
+					(length 5.08)
+					(name "IOT_44b"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "34"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 12.7 1.27 180)
+					(length 5.08)
+					(name "IOT_46b_G0"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "35"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 12.7 -1.27 180)
+					(length 5.08)
+					(name "IOT_48b"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "36"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 12.7 -3.81 180)
+					(length 5.08)
+					(name "IOT_45a_G1"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "37"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 12.7 -6.35 180)
+					(length 5.08)
+					(name "IOT_50b"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "38"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 12.7 -8.89 180)
+					(length 5.08)
+					(name "RGB0"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "39"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 12.7 -11.43 180)
+					(length 5.08)
+					(name "RGB1"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "40"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 12.7 -13.97 180)
+					(length 5.08)
+					(name "IO_SPARE"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "41"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 12.7 -16.51 180)
+					(length 5.08)
+					(name "IOT_51a"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "42"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 12.7 -19.05 180)
+					(length 5.08)
+					(name "IOT_49a"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "43"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 12.7 -21.59 180)
+					(length 5.08)
+					(name "IOB_3b_G6"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "44"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 12.7 -24.13 180)
+					(length 5.08)
+					(name "IOB_5b"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "45"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 12.7 -26.67 180)
+					(length 5.08)
+					(name "IOB_0a"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "46"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 12.7 -29.21 180)
+					(length 5.08)
+					(name "IOB_2a"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "47"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 12.7 -31.75 180)
+					(length 5.08)
+					(name "IOB_4a"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "48"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -12.7 1.27 0)
+					(length 5.08)
+					(name "EP_GND"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "49"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(text "decision #1 RESOLVED this session (project owner's own call): built a real 2-element\ninterferometric direction-finder on the EXISTING AD8302, not a 3+ antenna array (that\nwould need new PCB area/FPGA pins/RF chains -- flagged back as its own proposal if ever\nwanted, not silently built). U2 (Bank 2/IOB, channel 1) VIN <- AD8302_VMAG, U3 (Bank 0/IOT,\nchannel 2) VIN <- AD8302_VPHS (both global-labelled from ESP32_Radios.kicad_sch, where\nAD8302 U5 actually lives) -- real line-of-bearing DF with the standard, known front/back\n180-degree ambiguity of a 2-element interferometer (not unambiguous 360 degrees -- that\nneeds 3+ elements, a separate proposal). The existing ESP32 GPIO taps (IO7/IO8) on the\nsame AD8302_VMAG/VPHS nets are kept too, for lower-rate telemetry/logging alongside the\nFPGA's own high-speed correlation path -- AD8302's outputs are low-Z buffered, fine to\ndrive both in parallel. VIN_GND -> GND. VRT/VRM/VRB on BOTH ADCs now driven from one\nshared resistor-ladder (R65-R68, see code comments): real numbers from TI's own\nADC08100 datasheet typical characterization point (VRT~1.9V/VRB~0.3V) chosen because it\nbrackets AD8302's own real VMAG/VPHS swing (ADI datasheet: ~0.03-1.8V, 0.9V center,\nindependent of VPOS) -- divider sized to ~41mA bias (~2x the combined worst-case\n5.3-10.6mA-per-ADC ladder draw) to hold voltage under load; a simple-resistor-divider\ncompromise, FLAGGED: a dedicated low-noise reference buffer IC would be more robust for\nproduction, not built here (scope judgment call). NOT ADDED: TI's recommended 0.1uF\nbypass caps on each ladder node -- 3 wiring approaches all left the cap isolated on its\nown orphan net per kicad-cli's own netlist export (a reproducible generator-script/\nconnectivity anomaly, not papered over -- see code comments); add 3x 0.1uF 0603 by hand\nin the GUI (ladder node -> GND) if wanted, not required for basic ADC function.\nAD8302's own INPA/INPB RF inputs (on\nESP32_Radios.kicad_sch) now have a real 50-ohm match network (ADI's own R=52.3ohm/\nC=47nF convention) feeding 2 NEW DEDICATED DF antennas -- sized generically for the\nSub-1GHz ISM band (matching this board's existing CC1101/SX1276 focus) but the exact\nband/antenna/connector choice is FLAGGED as the owner's own RF call, not assumed.\nADC-bus pin/bank assignment: DONE this session, from Lattice's own real FPGA-DS-02008-2.0\ndatasheet (no iCEcube2/pin-planner available in this environment -- worked directly from\nthe datasheet's own Sec 3.1.8 bank description + Table 4.12 VCCIO spec, see code comments\nfor the full real-source reasoning). ADC1 (U2) D0-D7/CLK/PD -> Bank 2 (IOB_xx pins 2-21),\nADC2 (U3) D0-D7/CLK/PD -> Bank 0 (IOT_xx pins 23-43) -- each bus kept entirely within one\nbank, the two channels deliberately split across opposite (top/bottom) banks for lower\ncrosstalk, both CLK lines on each bank's own GBUF-capable _Gx pin. Confirmed: all 3 VCCIO\nrails (banks 0/1/2) are already tied to +3V3_DIGITAL elsewhere on this sheet, and LVCMOS\n3.3 is a real supported sysI/O standard per the datasheet's Table 4.12 -- so no bank-voltage\nconflict exists for either bus. Exact bank choice (which channel gets Bank 0 vs Bank 2) and\nthe GBUF-pin-for-CLK choice are floor-planning judgment calls, not hard requirements --\nflagged as such rather than presented as the only possible assignment."
+		(exclude_from_sim no)
+		(at 30 260 0)
+		(effects
+			(font
+				(size 2 2)
+			)
+		)
+		(uuid "50c529f4-8ddb-46df-a36b-c2ea7bcce677")
+	)
+	(text "STATUS (added this session): 6 test points ADDED on the FPGA's (U15) configuration/SPI-bus nets (TP5-TP10, on CRESET_B/CDONE/RADIO_SPI_SCK/RADIO_SPI_MOSI/RADIO_SPI_MISO/CS_FPGA) for debug/bring-up access -- plain single-pad test points tapping these already-existing, already-driven nets, not a new connector (these pins are the FPGA's SPI-slave config path at boot, shared with the radio-IC SPI bus afterward, per this sheet's own existing net naming). See ESP32_Radios.kicad_sch for the SWD debug header (nRF52840) and ESP32-S3's own native-USB debug test points, and CM5_Compute.kicad_sch for the CM5 UART console header -- SWD/JTAG and UART console are kept on separate connectors per this project's own prior research."
+		(exclude_from_sim no)
+		(at 700 900 0)
+		(effects
+			(font
+				(size 2 2)
+			)
+		)
+		(uuid "513211c1-d45d-4655-abec-164d27c8d638")
+	)
+	(wire
+		(pts
+			(xy 137.3 103.49) (xy 280 56.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1ff4705c-31bb-4087-8821-29ea8353bbbe")
+	)
+	(wire
+		(pts
+			(xy 640 343.81) (xy 640 376.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b42a28ee-ab18-47eb-8f74-b0c32f0dbdce")
+	)
+	(wire
+		(pts
+			(xy 640 383.81) (xy 640 416.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b799f76c-dd72-441b-b01e-da0c6656dd48")
+	)
+	(wire
+		(pts
+			(xy 640 303.81) (xy 640 336.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c2dd65c0-7890-4540-a79e-54173c205209")
+	)
+	(wire
+		(pts
+			(xy 137.3 95.87) (xy 200 56.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e6fe6275-04bd-43c7-b4af-21dc478f983a")
+	)
+	(wire
+		(pts
+			(xy 137.3 93.33) (xy 230 56.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f70a64eb-c204-468d-942b-aa3f9df1b371")
+	)
+	(label "ADC1_PD"
+		(at 162.7 93.33 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "0e901a21-cad2-4594-9add-24c0a74b687d")
+	)
+	(label "ADC1_D2"
+		(at 72.7 88.57 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "12393e78-18ca-4ea6-a348-974615b85e7c")
+	)
+	(label "ADC2_D0"
+		(at 72.7 203.49 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "19fb0bcf-fba5-4c61-9eca-f1ecbb332f2f")
+	)
+	(label "ADC2_D3"
+		(at 162.7 103.49 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "1d028506-3a93-41ad-96ad-2bf62423fe82")
+	)
+	(label "ADC2_D7"
+		(at 72.7 221.27 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "21cfe7f4-19be-4675-9218-3ddf4be4dee9")
+	)
+	(label "ADC2_D3"
+		(at 72.7 211.11 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "21d2cf72-f330-4a91-bbe2-9e1f61e1a1d7")
+	)
+	(label "ADC1_D2"
+		(at 137.3 126.35 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "21dcf6b6-74f8-4ac3-a4c5-18b89a3cbf04")
+	)
+	(label "ADC2_D5"
+		(at 162.7 111.11 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "282495e5-bb3e-42c1-be93-aabb8c5fab62")
+	)
+	(label "ADC2_D2"
+		(at 72.7 208.57 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "2e59ce96-cd9f-48e7-a3cf-05245d8f319f")
+	)
+	(label "ADC1_CLK"
+		(at 162.7 90.79 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "3741ef6c-c43c-41e0-80a4-10263bec4625")
+	)
+	(label "ADC_VRB"
+		(at 47.3 106.35 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "375d1f54-09af-4810-bfd3-d1ce42b7663b")
+	)
+	(label "ADC_VRT"
+		(at 47.3 208.57 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "3e6db8a8-64a9-4515-a78d-68a27a9d5876")
+	)
+	(label "ADC1_D7"
+		(at 72.7 101.27 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "42bf4dbb-62a1-4f78-9d86-3e4c750fe7cf")
+	)
+	(label "ADC2_D1"
+		(at 72.7 206.03 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "42f7ff15-09d7-403f-b1a7-c21b39d2b420")
+	)
+	(label "ADC2_CLK"
+		(at 72.7 226.35 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "44318546-15dd-48b2-a23b-e96efced4c39")
+	)
+	(label "ADC1_PD"
+		(at 72.7 103.81 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "4455e028-9f9c-489c-bf01-79c122b399ee")
+	)
+	(label "ADC_VRT"
+		(at 47.3 88.57 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "5036adfa-5c5f-447f-842e-6cd585f2a134")
+	)
+	(label "ADC1_D4"
+		(at 72.7 93.65 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "50c556dd-504c-47ab-af26-3d2815ef4c7c")
+	)
+	(label "ADC2_D1"
+		(at 162.7 98.41 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "51523c05-a4df-4eb3-a666-a4daae84a9ec")
+	)
+	(label "ADC1_D0"
+		(at 137.3 121.27 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "5b980a3f-3d86-4ba3-86e2-723211537923")
+	)
+	(label "ADC2_D4"
+		(at 72.7 213.65 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "5c10bb75-c014-4d0a-abcb-a37995a22f19")
+	)
+	(label "ADC_VRT"
+		(at 640 303.81 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "5c2fd167-ded4-4c35-9623-350fee14c353")
+	)
+	(label "ADC1_D5"
+		(at 137.3 133.97 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "6142f204-b4f3-4e66-a52c-7378182cc53c")
+	)
+	(label "ADC2_D6"
+		(at 72.7 218.73 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "6b0d3866-fd1a-4cbd-aeef-3621b940dccc")
+	)
+	(label "ADC1_D6"
+		(at 72.7 98.73 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "714bbab0-7de3-4959-974a-0ae2a1b8c908")
+	)
+	(label "ADC1_D3"
+		(at 137.3 128.89 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "753f23a5-c9df-44dd-ae55-19cafc49bb7b")
+	)
+	(label "ADC2_D6"
+		(at 162.7 113.65 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "75dd8d07-4f5e-426e-9d41-10388ae9c594")
+	)
+	(label "ADC2_D7"
+		(at 162.7 116.19 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "760cae2e-db18-4297-8588-68623ad96c6b")
+	)
+	(label "ADC1_D5"
+		(at 72.7 96.19 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "774e4f0b-2681-4e0c-9f96-8a67e4b7680a")
+	)
+	(label "ADC2_PD"
+		(at 162.7 121.27 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "7b4efbc5-9964-4c4b-bfb7-c79e2548bee1")
+	)
+	(label "ADC_VRB"
+		(at 47.3 226.35 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "8e692cae-2fb9-4407-9d71-88ec413e47ef")
+	)
+	(label "ADC1_D1"
+		(at 137.3 123.81 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "903b03d2-05c8-4a03-bf27-8223cdf362db")
+	)
+	(label "ADC1_D0"
+		(at 72.7 83.49 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "918d79c4-b437-4be5-94f0-4c104fc26b9a")
+	)
+	(label "ADC1_D6"
+		(at 137.3 136.51 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "949e791f-7af8-42ef-9737-6bbf68cd5890")
+	)
+	(label "ADC1_D7"
+		(at 137.3 139.05 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "952e7813-83ad-46a8-b42b-771e0960d6bf")
+	)
+	(label "ADC_VRM"
+		(at 640 343.81 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "97b94ff9-72e5-447e-9c20-dfce6c664fa5")
+	)
+	(label "ADC2_PD"
+		(at 72.7 223.81 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "9e9cb25d-4d5e-45a3-9e47-96e39638e225")
+	)
+	(label "ADC2_D2"
+		(at 162.7 100.95 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "a5bc240e-bb28-4be0-b569-15e7ff9bc17b")
+	)
+	(label "ADC2_D0"
+		(at 162.7 95.87 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "b223dd2a-67a6-4520-8567-3808a95a2aa5")
+	)
+	(label "ADC_VRM"
+		(at 47.3 223.81 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "bfa68086-aacb-49b5-ac0d-34100d123504")
+	)
+	(label "ADC2_CLK"
+		(at 162.7 118.73 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "c972da57-a690-4027-890a-fa872f2e95c5")
+	)
+	(label "ADC1_D3"
+		(at 72.7 91.11 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "d3cea841-8710-4853-8ca0-223b4338d5e1")
+	)
+	(label "ADC_VRB"
+		(at 640 383.81 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "d7360321-3233-4d8c-b2e4-d41e6f04a783")
+	)
+	(label "ADC1_D4"
+		(at 137.3 131.43 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "da9eefcb-3a5f-467d-af36-6ebbc8341d9d")
+	)
+	(label "ADC1_CLK"
+		(at 72.7 106.35 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "dcc79c42-9a27-480e-8959-cc36184cc4b2")
+	)
+	(label "ADC2_D4"
+		(at 162.7 106.03 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "e29cdbf6-6d05-4382-a970-e351c7fc9d8b")
+	)
+	(label "ADC2_D5"
+		(at 72.7 216.19 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "e8d0531b-42a0-4d15-bfe9-892a49d2df22")
+	)
+	(label "ADC_VRM"
+		(at 47.3 103.81 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "f492a004-7ed5-4784-898f-8ad2c180c333")
+	)
+	(label "ADC1_D1"
+		(at 72.7 86.03 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "ffdd5213-1fb0-49b4-97d9-497156d24b02")
+	)
+	(global_label "GND"
+		(shape passive)
+		(at 47.3 93.65 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "05ea61d1-a8d5-4efc-a679-75feeb23d871")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 47.3 93.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "CDONE"
+		(shape output)
+		(at 137.3 93.33 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "0c689371-5438-4af1-8fce-612a0fc9e36f")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 137.3 93.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "RADIO_SPI_MISO"
+		(shape passive)
+		(at 900 970 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "15ca2ba2-af88-4d0c-84ae-de15a69b51f7")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 900 970 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "+3V3_RF"
+		(shape input)
+		(at 47.3 111.43 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "1cbba246-ba15-4f39-8bae-8cd250ac4845")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 47.3 111.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape passive)
+		(at 47.3 218.73 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "213b14e0-716b-42eb-a321-5d3714bcfdc7")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 47.3 218.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "CS_FPGA"
+		(shape input)
+		(at 137.3 103.49 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "219522ed-bd77-4c61-83f3-f9680ade0449")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 137.3 103.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "+3V3_DIGITAL"
+		(shape input)
+		(at 137.3 108.57 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "23c4d74e-dfd5-45c5-bdb8-96c485171bab")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 137.3 108.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "RADIO_SPI_MOSI"
+		(shape passive)
+		(at 930 950 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "25028386-cb33-41ce-bf62-e1201cc8e314")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 930 950 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape passive)
+		(at 47.3 86.03 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "28aec22c-371d-4649-8ac0-95bf812b585a")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 47.3 86.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape passive)
+		(at 137.3 118.73 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "2c6953d6-4ee2-4376-9def-a908be9446f2")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 137.3 118.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "+3V3_DIGITAL"
+		(shape input)
+		(at 137.3 111.11 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "31027a97-cb16-4181-b37c-cec1ca4cb438")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 137.3 111.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "+3V3_DIGITAL"
+		(shape input)
+		(at 47.3 116.51 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "35412488-087f-4224-aa97-b665a4739b9d")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 47.3 116.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape passive)
+		(at 640 423.81 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "398e84f1-126b-4a38-8a13-4efd560e5ffe")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 640 423.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "+3V3_DIGITAL"
+		(shape input)
+		(at 137.3 88.25 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "41007432-bfc3-4f0f-a460-4fd04751fb2d")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 137.3 88.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "+3V3_RF"
+		(shape input)
+		(at 47.3 203.49 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "498a28ba-6fa6-4b54-b4a6-26cf35d41768")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 47.3 203.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "+3V3_DIGITAL"
+		(shape input)
+		(at 200 63.81 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "53f7643e-d918-4b9f-9351-7f4f67c86232")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 200 63.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape passive)
+		(at 47.3 233.97 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "6c0ea543-0475-4797-a624-e5c71893de36")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 47.3 233.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "RADIO_SPI_SCK"
+		(shape passive)
+		(at 920 950 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "6f7686a6-2542-4040-a0f1-a4d043eb4023")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 920 950 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "CDONE"
+		(shape passive)
+		(at 910 950 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "74b27574-6f65-48c8-8067-0415054139a5")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 910 950 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape passive)
+		(at 47.3 101.27 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "7b52ab54-bb3b-461e-8a42-fe1ee54abeae")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 47.3 101.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "+3V3_DIGITAL"
+		(shape input)
+		(at 280 63.81 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "7e6ec04f-a50b-4db6-8d77-b39db1cb5584")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 280 63.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape passive)
+		(at 47.3 113.97 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "83b12423-cbd0-4d0b-a2fd-c02f0f1df9fa")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 47.3 113.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "RADIO_SPI_SCK"
+		(shape input)
+		(at 137.3 100.95 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "8463e64c-6beb-4217-940e-71893d291bb9")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 137.3 100.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "+3V3_RF_ANALOG"
+		(shape input)
+		(at 640 296.19 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "863fb45a-d34b-4a6c-aea6-9b3a1f68ef3d")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 640 296.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "+3V3_RF"
+		(shape input)
+		(at 47.3 231.43 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "8f4d4e56-de72-4220-a2d7-6a49a46fe354")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 47.3 231.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape passive)
+		(at 47.3 98.73 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "93bea4a5-5b49-44bf-b0a1-ba373c436d03")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 47.3 98.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "CRESET_B"
+		(shape passive)
+		(at 900 950 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "a1eba98f-ad00-4bcd-bdc6-6b0e2e7c4a52")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 900 950 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "+3V3_DIGITAL"
+		(shape input)
+		(at 47.3 236.51 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "b55c9f67-09a1-4134-bb12-3d273e5ea942")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 47.3 236.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "RADIO_SPI_MISO"
+		(shape output)
+		(at 137.3 98.41 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "b82aa268-8284-408d-8380-721cdb409da0")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 137.3 98.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape passive)
+		(at 47.3 108.89 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "b97bb2fb-d845-4d77-98cf-de8f2c0e2343")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 47.3 108.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "+3V3_DIGITAL"
+		(shape input)
+		(at 137.3 116.19 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "baf7d4fa-1793-4515-91d4-ff20eb499f0a")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 137.3 116.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "AD8302_VMAG"
+		(shape input)
+		(at 47.3 96.19 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "bb44d98e-4ca2-48c8-81fb-86757f8f1086")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 47.3 96.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "CS_FPGA"
+		(shape passive)
+		(at 910 970 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "c18abf13-9f71-41b6-9c25-56ea68ea50fd")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 910 970 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "CRESET_B"
+		(shape input)
+		(at 137.3 95.87 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "c1986a87-bb06-43d5-832d-292697ad7295")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 137.3 95.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "+1V2_FPGA"
+		(shape input)
+		(at 137.3 90.79 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "c9d775e6-63a5-467c-8f4a-f966613cec62")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 137.3 90.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "+1V2_FPGA"
+		(shape input)
+		(at 137.3 113.65 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "cbd687bc-c7de-4e84-a572-f9e72bea333c")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 137.3 113.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "+3V3_RF"
+		(shape input)
+		(at 47.3 83.49 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "d12f6a27-7fcd-4414-a33c-eb812e479305")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 47.3 83.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape passive)
+		(at 47.3 221.27 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "dbd48831-6212-449c-a7d8-978fadbabdcb")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 47.3 221.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape passive)
+		(at 47.3 213.65 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "def9aa3e-1dfe-4221-857a-bff3d52f21af")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 47.3 213.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape passive)
+		(at 47.3 206.03 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "e2e99992-459b-4b09-932e-3001a66094f8")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 47.3 206.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "RADIO_SPI_MOSI"
+		(shape input)
+		(at 137.3 106.03 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "e414c146-d86a-471f-9cbe-c7b59daf4cfb")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 137.3 106.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "+3V3_RF"
+		(shape input)
+		(at 47.3 91.11 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "e763a102-f53f-4702-b75b-ff23072744c2")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 47.3 91.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape passive)
+		(at 47.3 228.89 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "ec0e40dc-b0bd-4671-b70d-677e4f25cd8a")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 47.3 228.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "+3V3_DIGITAL"
+		(shape input)
+		(at 230 63.81 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "f2da03ab-eeed-4c50-80d2-e06424c479d5")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 230 63.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "+3V3_RF"
+		(shape input)
+		(at 47.3 211.11 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "f7923422-d520-485f-8b5c-22bd3062f20d")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 47.3 211.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "AD8302_VPHS"
+		(shape input)
+		(at 47.3 216.19 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "fc58fc63-4cdc-4a95-ac03-e93d75ebdccb")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 47.3 216.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 640 420 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "1b93ec62-6141-463c-88ce-2a9ed45e3e0e")
+		(property "Reference" "R68"
+			(at 640 417 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "7.5"
+			(at 640 418.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 640 421.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 640 420 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "ADC ref ladder: VRB to GND (closes the divider) -- TI ADC08100 typical VRT=1.9V/VRB=0.3V characterization point (SNAS060), chosen because it brackets AD8302's real 0.03-1.8V VMAG/VPHS swing"
+			(at 640 420 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d2f1b7b1-f1b6-4851-89ef-144e2aa49aef")
+		)
+		(pin "2"
+			(uuid "95bc3c06-8d02-44e2-b044-7847c5137df9")
+		)
+		(instances
+			(project "nexus-probe-v3-merged"
+				(path "/fa91abf8-d737-448e-a3da-6f793432f128/931b0cfe-1edd-47ef-9a30-828b0aa443b5"
+					(reference "R68")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 930 950 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "27c50695-2c9a-4754-95f7-ae89f37dd0e1")
+		(property "Reference" "TP8"
+			(at 930 947 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "RADIO_SPI_MOSI"
+			(at 930 948.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 930 951.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 930 950 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "FPGA (U15) config/SPI-bus test point on the existing RADIO_SPI_MOSI net -- added for bring-up/debug access, not a new connector; this net is already wired elsewhere on this sheet."
+			(at 930 950 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c0fba486-5216-475d-a475-518b3dd363f1")
+		)
+		(instances
+			(project "nexus-probe-v3-merged"
+				(path "/fa91abf8-d737-448e-a3da-6f793432f128/931b0cfe-1edd-47ef-9a30-828b0aa443b5"
+					(reference "TP8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "nexus_custom:ADC08100CIMTC-NOPB")
+		(at 60 220 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "30cf6153-58b6-4230-99e1-9915d472164c")
+		(property "Reference" "U3"
+			(at 60 217 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "ADC08100CIMTC/NOPB (channel 2 -- 2nd DF antenna, NEW per decision #1)"
+			(at 60 218.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_SO:TSSOP-24_4.4x7.8mm_P0.65mm"
+			(at 60 221.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 60 220 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 60 220 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "de12a80d-3167-4403-8ffa-15c001af5d30")
+		)
+		(pin "2"
+			(uuid "d5e0549a-e036-42f8-8e5d-7701ef076f7d")
+		)
+		(pin "3"
+			(uuid "7e48d737-9662-4dc8-8fa0-2a17b1c7cac6")
+		)
+		(pin "4"
+			(uuid "7c45d97e-e3de-4713-9f7a-5b5e6c91eae7")
+		)
+		(pin "5"
+			(uuid "58682937-c9c9-4d52-ba27-4629e7b700dd")
+		)
+		(pin "6"
+			(uuid "813b9253-637c-44e6-99c6-baf743725966")
+		)
+		(pin "7"
+			(uuid "4bfc0fe0-30a8-415c-b068-577152fd6d12")
+		)
+		(pin "8"
+			(uuid "8208b541-94d1-41c2-8f8a-56487172364f")
+		)
+		(pin "9"
+			(uuid "c0e927c7-7097-428b-8064-567463a30be7")
+		)
+		(pin "10"
+			(uuid "fe943654-ec61-44b1-ac8d-acb4a1f2c1f0")
+		)
+		(pin "11"
+			(uuid "53d378b4-60b3-40b5-b239-a152a6beade6")
+		)
+		(pin "12"
+			(uuid "79fd3d34-f7e1-4938-a4fd-3772fe63a72b")
+		)
+		(pin "17"
+			(uuid "091f1350-5be0-4b95-9db9-c2b1f23ab0b7")
+		)
+		(pin "18"
+			(uuid "6c7b3de8-06ac-4a22-8014-b5109dafc2ed")
+		)
+		(pin "13"
+			(uuid "2f9a9286-46b1-4028-af2e-e4a6e1c8ca52")
+		)
+		(pin "14"
+			(uuid "571304b2-391b-4c38-9965-2386d4fa5556")
+		)
+		(pin "15"
+			(uuid "af068a4d-7b2b-4be4-be66-0a9521516473")
+		)
+		(pin "16"
+			(uuid "ff413d2b-4d6c-4850-9275-62cd8f764d2a")
+		)
+		(pin "19"
+			(uuid "4267fa48-4a33-47ab-9ac7-3ba4953c6275")
+		)
+		(pin "20"
+			(uuid "374871bd-5f3e-461b-bd52-852ddcd47a65")
+		)
+		(pin "21"
+			(uuid "4c5b29bb-16e8-45de-a070-fbd026b6d37e")
+		)
+		(pin "22"
+			(uuid "024480a5-17f1-4618-808c-e7424e0206d2")
+		)
+		(pin "23"
+			(uuid "c37b4add-2e12-45e5-9ab5-cb557b2aa121")
+		)
+		(pin "24"
+			(uuid "340f616f-6ba8-457c-a5af-0d836f0f04f0")
+		)
+		(instances
+			(project "nexus-probe-v3-merged"
+				(path "/fa91abf8-d737-448e-a3da-6f793432f128/931b0cfe-1edd-47ef-9a30-828b0aa443b5"
+					(reference "U3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 900 950 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "38966d38-79a5-40d0-9dd0-51252b2600ed")
+		(property "Reference" "TP5"
+			(at 900 947 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "CRESET_B"
+			(at 900 948.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 900 951.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 900 950 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "FPGA (U15) config/SPI-bus test point on the existing CRESET_B net -- added for bring-up/debug access, not a new connector; this net is already wired elsewhere on this sheet."
+			(at 900 950 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "62ceaf66-4a9b-4d75-a107-02aa1551fc56")
+		)
+		(instances
+			(project "nexus-probe-v3-merged"
+				(path "/fa91abf8-d737-448e-a3da-6f793432f128/931b0cfe-1edd-47ef-9a30-828b0aa443b5"
+					(reference "TP5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 230 60 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "3a0f1a82-7c58-41d6-9dd7-cda8d75ff071")
+		(property "Reference" "R11"
+			(at 230 57 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10k"
+			(at 230 58.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 230 61.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 230 60 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "CDONE pull-up (open-drain config-done handshake pin)"
+			(at 230 60 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8a8b8d58-063a-43b9-8057-8f5c0009d738")
+		)
+		(pin "2"
+			(uuid "3023e668-8b19-4981-8031-61ca96394d68")
+		)
+		(instances
+			(project "nexus-probe-v3-merged"
+				(path "/fa91abf8-d737-448e-a3da-6f793432f128/931b0cfe-1edd-47ef-9a30-828b0aa443b5"
+					(reference "R11")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 920 950 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "40381657-9df0-4790-a254-f0213806392c")
+		(property "Reference" "TP7"
+			(at 920 947 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "RADIO_SPI_SCK"
+			(at 920 948.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 920 951.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 920 950 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "FPGA (U15) config/SPI-bus test point on the existing RADIO_SPI_SCK net -- added for bring-up/debug access, not a new connector; this net is already wired elsewhere on this sheet."
+			(at 920 950 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e0e86683-51f4-497b-9e09-bc53a275ea93")
+		)
+		(instances
+			(project "nexus-probe-v3-merged"
+				(path "/fa91abf8-d737-448e-a3da-6f793432f128/931b0cfe-1edd-47ef-9a30-828b0aa443b5"
+					(reference "TP7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 200 60 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "59025b52-8195-4758-8358-9b57afaaca78")
+		(property "Reference" "R10"
+			(at 200 57 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10k"
+			(at 200 58.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 200 61.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 200 60 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "CRESET_B external pull-up (iCE40 has none internally, per Lattice FPGA-TN-02001)"
+			(at 200 60 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ead7df19-7c2b-47e7-aed6-9ff4443feb70")
+		)
+		(pin "2"
+			(uuid "31f4221c-0b65-4fd5-b17a-75167564e7c2")
+		)
+		(instances
+			(project "nexus-probe-v3-merged"
+				(path "/fa91abf8-d737-448e-a3da-6f793432f128/931b0cfe-1edd-47ef-9a30-828b0aa443b5"
+					(reference "R10")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 910 950 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "5fa18756-1441-4065-ba7d-4fe1ceb1940e")
+		(property "Reference" "TP6"
+			(at 910 947 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "CDONE"
+			(at 910 948.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 910 951.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 910 950 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "FPGA (U15) config/SPI-bus test point on the existing CDONE net -- added for bring-up/debug access, not a new connector; this net is already wired elsewhere on this sheet."
+			(at 910 950 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ac32f907-8f79-4e8a-aa91-8c67639abefe")
+		)
+		(instances
+			(project "nexus-probe-v3-merged"
+				(path "/fa91abf8-d737-448e-a3da-6f793432f128/931b0cfe-1edd-47ef-9a30-828b0aa443b5"
+					(reference "TP6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 910 970 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "999e3b12-f625-4c11-bb75-64eba3e85dc9")
+		(property "Reference" "TP10"
+			(at 910 967 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "CS_FPGA"
+			(at 910 968.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 910 971.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 910 970 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "FPGA (U15) config/SPI-bus test point on the existing CS_FPGA net -- added for bring-up/debug access, not a new connector; this net is already wired elsewhere on this sheet."
+			(at 910 970 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "cbd8e2c6-30cc-495b-ad38-42143334494d")
+		)
+		(instances
+			(project "nexus-probe-v3-merged"
+				(path "/fa91abf8-d737-448e-a3da-6f793432f128/931b0cfe-1edd-47ef-9a30-828b0aa443b5"
+					(reference "TP10")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 640 300 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "9cf99521-07a8-4ea7-8118-a7cab1167ee3")
+		(property "Reference" "R65"
+			(at 640 297 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "33"
+			(at 640 298.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 640 301.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 640 300 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "ADC ref ladder: +3V3_RF_ANALOG to VRT node (sized for VRT~1.95V at ~41mA bias) -- TI ADC08100 typical VRT=1.9V/VRB=0.3V characterization point (SNAS060), chosen because it brackets AD8302's real 0.03-1.8V VMAG/VPHS swing"
+			(at 640 300 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b92813dc-361d-45c5-8552-998788042523")
+		)
+		(pin "2"
+			(uuid "22083e34-f652-40c5-8a0c-49b1fcddd11e")
+		)
+		(instances
+			(project "nexus-probe-v3-merged"
+				(path "/fa91abf8-d737-448e-a3da-6f793432f128/931b0cfe-1edd-47ef-9a30-828b0aa443b5"
+					(reference "R65")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 280 60 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "adc5ff3e-df37-4ccf-b470-5ea99e8bd91a")
+		(property "Reference" "R30"
+			(at 280 57 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10k"
+			(at 280 58.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 280 61.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 280 60 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "CS_FPGA (SPI_SS) local idle-high pull-up"
+			(at 280 60 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ea1ce4c0-bdad-4384-ad28-1df5bd2d3fb4")
+		)
+		(pin "2"
+			(uuid "a1937c15-a91d-49fe-972c-0bfbb04cc8bf")
+		)
+		(instances
+			(project "nexus-probe-v3-merged"
+				(path "/fa91abf8-d737-448e-a3da-6f793432f128/931b0cfe-1edd-47ef-9a30-828b0aa443b5"
+					(reference "R30")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "nexus_custom:ICE40UP5K-SG48I")
+		(at 150 120 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "dac1d9d3-e303-4ef6-b90e-c63453fa3c2e")
+		(property "Reference" "U15"
+			(at 150 117 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "ICE40UP5K-SG48I"
+			(at 150 118.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_DFN_QFN:QFN-48-1EP_7x7mm_P0.5mm_EP5.15x5.15mm"
+			(at 150 121.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 150 120 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 150 120 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2e8f94c5-18a9-4deb-adbd-0f41ac14976a")
+		)
+		(pin "5"
+			(uuid "f05e8fa2-9a56-438a-a31e-d20c8eed1363")
+		)
+		(pin "7"
+			(uuid "4cc9dfcd-0603-4ff8-8de4-0802e1dff331")
+		)
+		(pin "8"
+			(uuid "77395852-2bcc-4234-bc8a-d7219b831271")
+		)
+		(pin "14"
+			(uuid "f9d31f17-2225-40db-88fa-cd9275de4fc7")
+		)
+		(pin "15"
+			(uuid "30195c17-e7b1-4392-9c1f-54c3dec13c96")
+		)
+		(pin "16"
+			(uuid "479865ed-fe4f-47e9-bb0d-1d80f62cbf5c")
+		)
+		(pin "17"
+			(uuid "ad633a23-3455-47f7-bf15-d98547e8a088")
+		)
+		(pin "22"
+			(uuid "2f840398-09f6-4fb4-b116-98a5ad7187f0")
+		)
+		(pin "24"
+			(uuid "725fa760-10d6-42bb-ab8a-676df1e9a512")
+		)
+		(pin "29"
+			(uuid "41ac8d22-437c-429a-aeea-cdca25f9d8c4")
+		)
+		(pin "33"
+			(uuid "a4b67394-1505-41ff-86c1-9be4070477fa")
+		)
+		(pin "49"
+			(uuid "bb746a40-541e-4b6c-a29a-6d9aa4d1add2")
+		)
+		(pin "2"
+			(uuid "a4d12454-2322-4085-b068-7d9f7395190b")
+		)
+		(pin "3"
+			(uuid "f182b9d7-d0e4-4230-9717-36fc1c7efe39")
+		)
+		(pin "4"
+			(uuid "e496c639-5d73-40db-a131-13722cd12712")
+		)
+		(pin "6"
+			(uuid "5776c7ef-0057-4653-a33c-59ba8011480c")
+		)
+		(pin "9"
+			(uuid "a5e386a7-4022-4b42-96d1-e9ef89128369")
+		)
+		(pin "10"
+			(uuid "75fe5f3d-dde6-439a-af26-3e07efdf160f")
+		)
+		(pin "11"
+			(uuid "69e128c4-3619-4ebc-8e57-a74c0b6d9978")
+		)
+		(pin "12"
+			(uuid "5e3bcf2a-0797-4153-b02c-fbdc16a953f8")
+		)
+		(pin "13"
+			(uuid "8ba20177-c2d1-4704-8b4d-7f32c93cf408")
+		)
+		(pin "18"
+			(uuid "e50a1b55-1706-4ed7-ac28-a6f373f7cb2d")
+		)
+		(pin "19"
+			(uuid "29cacd06-1f5b-4a6d-963b-f3f15766dad6")
+		)
+		(pin "20"
+			(uuid "9011f104-7e92-4721-bf78-acface27390e")
+		)
+		(pin "21"
+			(uuid "5847c145-4c24-4d35-96c6-28bb14e46e57")
+		)
+		(pin "23"
+			(uuid "06eb2cd7-20c4-45d9-a3e3-143190681353")
+		)
+		(pin "25"
+			(uuid "5af2036a-8f4e-4ee6-b5c8-883827a193a6")
+		)
+		(pin "26"
+			(uuid "3270fd5b-77ba-4eb1-a522-1e25b74e8d5a")
+		)
+		(pin "27"
+			(uuid "3e39508b-df08-4cf0-acee-33516df35b68")
+		)
+		(pin "28"
+			(uuid "2a48a9c8-3b61-4bd8-92db-14d9895658fc")
+		)
+		(pin "30"
+			(uuid "3de917d5-a4dc-436e-b478-5a586f4ab47b")
+		)
+		(pin "31"
+			(uuid "706f5742-e0bc-4829-b622-8d76549dfd18")
+		)
+		(pin "32"
+			(uuid "1686c2f5-8240-4306-8686-66e7ee0e74c4")
+		)
+		(pin "34"
+			(uuid "a3156659-8874-40ee-8862-01048aeb88ab")
+		)
+		(pin "35"
+			(uuid "141e680f-058a-4f1c-8764-07f32cf52145")
+		)
+		(pin "36"
+			(uuid "08260968-3507-456e-8a84-4e90666aff36")
+		)
+		(pin "37"
+			(uuid "388f239d-96ed-401b-9c44-6d672a895f21")
+		)
+		(pin "38"
+			(uuid "5e9d8c50-c3f5-45d5-ada6-60d86cc5147c")
+		)
+		(pin "39"
+			(uuid "01598433-7dc1-4f0e-af41-22507cf326e1")
+		)
+		(pin "40"
+			(uuid "c4b06e97-11ee-4d36-8a3c-e54cb20f4b00")
+		)
+		(pin "41"
+			(uuid "9f5b3bae-4a49-4a98-a483-8825ae951304")
+		)
+		(pin "42"
+			(uuid "11f3db9e-7509-4a09-a3a9-b0792c3341d6")
+		)
+		(pin "43"
+			(uuid "ced703f7-070b-44c1-90e6-43a2b1edc605")
+		)
+		(pin "44"
+			(uuid "6b34995a-ed09-41c4-908e-3d3bf80ffd1e")
+		)
+		(pin "45"
+			(uuid "93dde613-2c22-4332-914e-d78eea6a7372")
+		)
+		(pin "46"
+			(uuid "73b88d52-9966-439e-aa58-2eefa0ec481b")
+		)
+		(pin "47"
+			(uuid "3e18d8dc-8a54-4ded-810c-d0854ee3edf2")
+		)
+		(pin "48"
+			(uuid "57cd0102-c365-4f85-a4e9-c3d79aa92ec2")
+		)
+		(instances
+			(project "nexus-probe-v3-merged"
+				(path "/fa91abf8-d737-448e-a3da-6f793432f128/931b0cfe-1edd-47ef-9a30-828b0aa443b5"
+					(reference "U15")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 640 380 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "e0875df9-a83a-49bf-a9a6-eae56aa71f66")
+		(property "Reference" "R67"
+			(at 640 377 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "20"
+			(at 640 378.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 640 381.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 640 380 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "ADC ref ladder: VRM to VRB node (VRB~0.31V) -- TI ADC08100 typical VRT=1.9V/VRB=0.3V characterization point (SNAS060), chosen because it brackets AD8302's real 0.03-1.8V VMAG/VPHS swing"
+			(at 640 380 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e4b20288-da76-4a20-8859-e07456da3b35")
+		)
+		(pin "2"
+			(uuid "a0c0e5f2-dd9e-41a2-a417-d8ff7378fdbe")
+		)
+		(instances
+			(project "nexus-probe-v3-merged"
+				(path "/fa91abf8-d737-448e-a3da-6f793432f128/931b0cfe-1edd-47ef-9a30-828b0aa443b5"
+					(reference "R67")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "nexus_custom:ADC08100CIMTC-NOPB")
+		(at 60 100 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "e68f09c8-bbd1-4c74-ad79-8f73fc532efc")
+		(property "Reference" "U2"
+			(at 60 97 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "ADC08100CIMTC/NOPB (channel 1 -- analog DF front-end)"
+			(at 60 98.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_SO:TSSOP-24_4.4x7.8mm_P0.65mm"
+			(at 60 101.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 60 100 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 60 100 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "cbe3aca4-00b1-4d14-a0bc-2bb0c0810c6e")
+		)
+		(pin "2"
+			(uuid "29a31bd9-f417-479c-b308-9a9906beada7")
+		)
+		(pin "3"
+			(uuid "c929ca86-e27c-4e92-9204-3376166ffa9c")
+		)
+		(pin "4"
+			(uuid "2968867c-c349-4cc8-a60b-af10731be722")
+		)
+		(pin "5"
+			(uuid "33d4f59a-0871-4c07-90f6-e478a0ed148b")
+		)
+		(pin "6"
+			(uuid "69aa276e-28af-41ee-a391-572dd13621b0")
+		)
+		(pin "7"
+			(uuid "2ce3b609-61b9-4013-9306-f46bebe202f0")
+		)
+		(pin "8"
+			(uuid "3b5f194e-23cc-4d14-9442-f29efb5c5386")
+		)
+		(pin "9"
+			(uuid "eeb9363c-2dff-4122-beae-03546469bae7")
+		)
+		(pin "10"
+			(uuid "e5b7659c-43ea-4085-bb2c-17d03c8320f9")
+		)
+		(pin "11"
+			(uuid "950d398a-80c9-4079-b7e8-d939f9dd6d44")
+		)
+		(pin "12"
+			(uuid "07f10c4e-3351-4516-9bbf-5842dc83f82f")
+		)
+		(pin "17"
+			(uuid "0cef8047-5303-4f28-88e4-f468e69b6243")
+		)
+		(pin "18"
+			(uuid "248970ba-9d87-4838-87de-aec33da28b52")
+		)
+		(pin "13"
+			(uuid "1f43fb61-2756-497d-a029-51d872bada6f")
+		)
+		(pin "14"
+			(uuid "59cf0d02-01b0-4545-87ef-fc82e6b0f233")
+		)
+		(pin "15"
+			(uuid "daa52b4e-9bba-497f-85b2-7ed25cc52315")
+		)
+		(pin "16"
+			(uuid "bc14adb8-0011-46cf-93f1-b3c257eabc33")
+		)
+		(pin "19"
+			(uuid "a4c050ef-1857-4ea8-a7e0-2980fa6056f7")
+		)
+		(pin "20"
+			(uuid "7101376c-f0d1-4879-aada-67d6b25c2de3")
+		)
+		(pin "21"
+			(uuid "1e8b7907-e5c2-4219-a41a-09d4430c3fe9")
+		)
+		(pin "22"
+			(uuid "873bc6d1-630a-479f-9d90-ec7054079a64")
+		)
+		(pin "23"
+			(uuid "4fc6803b-7305-4243-86f5-a832f6d984bc")
+		)
+		(pin "24"
+			(uuid "6c78e6ff-476f-449a-9bec-b09c0eb712bc")
+		)
+		(instances
+			(project "nexus-probe-v3-merged"
+				(path "/fa91abf8-d737-448e-a3da-6f793432f128/931b0cfe-1edd-47ef-9a30-828b0aa443b5"
+					(reference "U2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 900 970 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f6bf33ae-02c3-4240-a1f4-3d7b22d44f55")
+		(property "Reference" "TP9"
+			(at 900 967 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "RADIO_SPI_MISO"
+			(at 900 968.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 900 971.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 900 970 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "FPGA (U15) config/SPI-bus test point on the existing RADIO_SPI_MISO net -- added for bring-up/debug access, not a new connector; this net is already wired elsewhere on this sheet."
+			(at 900 970 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a3c68a3d-6055-49ec-8f5c-5feaf446a75c")
+		)
+		(instances
+			(project "nexus-probe-v3-merged"
+				(path "/fa91abf8-d737-448e-a3da-6f793432f128/931b0cfe-1edd-47ef-9a30-828b0aa443b5"
+					(reference "TP9")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 640 340 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "fd184a68-5b12-4fa0-9618-e247ab867103")
+		(property "Reference" "R66"
+			(at 640 337 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "20"
+			(at 640 338.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 640 341.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 640 340 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "ADC ref ladder: VRT to VRM node (VRM~1.13V, monitor/bypass-only per TI guidance) -- TI ADC08100 typical VRT=1.9V/VRB=0.3V characterization point (SNAS060), chosen because it brackets AD8302's real 0.03-1.8V VMAG/VPHS swing"
+			(at 640 340 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c5762a21-7da6-41e6-9b20-f25ec1d3c24f")
+		)
+		(pin "2"
+			(uuid "f7782a15-3d9f-49bf-b912-419599abebeb")
+		)
+		(instances
+			(project "nexus-probe-v3-merged"
+				(path "/fa91abf8-d737-448e-a3da-6f793432f128/931b0cfe-1edd-47ef-9a30-828b0aa443b5"
+					(reference "R66")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "3")
+		)
+	)
+)

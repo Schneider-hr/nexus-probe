@@ -1,0 +1,233 @@
+** Drc report for nexus-probe-v3-merged.kicad_pcb **
+** Created on 2026-12-29T19:27:42 **
+** Report includes: Errors, Warnings, Exclusions **
+
+** Found 54 DRC violations **
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.2468 mm)
+    Rule: board setup constraints hole; error
+    @(46.5924 mm, 28.4248 mm): Track [Net-(J2-Pin_15)] on In1.Cu, length 10.7280 mm
+    @(46.9742 mm, 36.4500 mm): Via [Net-(J2-Pin_6)] on F.Cu - B.Cu
+[clearance]: Clearance violation (netclass 'Default' clearance 0.1200 mm; actual 0.1090 mm)
+    Rule: netclass 'Default'; error
+    @(46.9600 mm, 36.9100 mm): Micro via [Net-(J2-Pin_8)] on F.Cu - In3.Cu
+    @(47.2674 mm, 36.9954 mm): Track [Net-(J2-Pin_9)] on F.Cu, length 0.2699 mm
+[clearance]: Clearance violation (netclass 'Default' clearance 0.1200 mm; actual 0.1079 mm)
+    Rule: netclass 'Default'; error
+    @(46.7955 mm, 37.5100 mm): Track [Net-(J2-Pin_9)] on F.Cu, length 0.6674 mm
+    @(46.9600 mm, 36.9100 mm): Micro via [Net-(J2-Pin_8)] on F.Cu - In3.Cu
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.2336 mm)
+    Rule: board setup constraints hole; error
+    @(47.5373 mm, 36.9954 mm): Via [Net-(J2-Pin_9)] on F.Cu - B.Cu
+    @(46.9600 mm, 36.9100 mm): Micro via [Net-(J2-Pin_8)] on F.Cu - In3.Cu
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.2336 mm)
+    Rule: board setup constraints hole; error
+    @(47.5373 mm, 36.9954 mm): Via [Net-(J2-Pin_9)] on F.Cu - B.Cu
+    @(46.9600 mm, 36.9100 mm): Micro via [Net-(J2-Pin_8)] on F.Cu - In3.Cu
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.2336 mm)
+    Rule: board setup constraints hole; error
+    @(47.5373 mm, 36.9954 mm): Via [Net-(J2-Pin_9)] on F.Cu - B.Cu
+    @(46.9600 mm, 36.9100 mm): Micro via [Net-(J2-Pin_8)] on F.Cu - In3.Cu
+[clearance]: Clearance violation (netclass 'Default' clearance 0.1200 mm; actual 0.1102 mm)
+    Rule: netclass 'Default'; error
+    @(46.9742 mm, 36.4500 mm): Via [Net-(J2-Pin_6)] on F.Cu - B.Cu
+    @(46.9600 mm, 36.9100 mm): Micro via [Net-(J2-Pin_8)] on F.Cu - In3.Cu
+[clearance]: Clearance violation (netclass 'Default' clearance 0.1200 mm; actual 0.1102 mm)
+    Rule: netclass 'Default'; error
+    @(46.9742 mm, 36.4500 mm): Via [Net-(J2-Pin_6)] on F.Cu - B.Cu
+    @(46.9600 mm, 36.9100 mm): Micro via [Net-(J2-Pin_8)] on F.Cu - In3.Cu
+[clearance]: Clearance violation (netclass 'Default' clearance 0.1200 mm; actual 0.1102 mm)
+    Rule: netclass 'Default'; error
+    @(46.9742 mm, 36.4500 mm): Via [Net-(J2-Pin_6)] on F.Cu - B.Cu
+    @(46.9600 mm, 36.9100 mm): Micro via [Net-(J2-Pin_8)] on F.Cu - In3.Cu
+[clearance]: Clearance violation (netclass 'Default' clearance 0.1200 mm; actual 0.1102 mm)
+    Rule: netclass 'Default'; error
+    @(46.9742 mm, 36.4500 mm): Via [Net-(J2-Pin_6)] on F.Cu - B.Cu
+    @(46.9600 mm, 36.9100 mm): Micro via [Net-(J2-Pin_8)] on F.Cu - In3.Cu
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.2330 mm)
+    Rule: board setup constraints hole; error
+    @(47.2674 mm, 37.0381 mm): Track [Net-(J2-Pin_9)] on F.Cu, length 0.0427 mm
+    @(46.9600 mm, 36.9100 mm): Micro via [Net-(J2-Pin_8)] on F.Cu - In3.Cu
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.2336 mm)
+    Rule: board setup constraints hole; error
+    @(47.5373 mm, 36.9954 mm): Via [Net-(J2-Pin_9)] on F.Cu - B.Cu
+    @(46.9600 mm, 36.9100 mm): Micro via [Net-(J2-Pin_8)] on F.Cu - In3.Cu
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.2482 mm)
+    Rule: board setup constraints hole; error
+    @(202.5200 mm, 10.2500 mm): Pad 1 [/ESP32_Radios (radios/DF/security/watchdog)/NRF52840_DEC4_DEC6_TIE] of C35 on F.Cu
+    @(202.7578 mm, 9.6272 mm): Via [Net-(U6-DEC1)] on F.Cu - B.Cu
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.2467 mm)
+    Rule: board setup constraints hole; error
+    @(94.9750 mm, 111.7730 mm): Track [/ESP32_Radios (radios/DF/security/watchdog)/BG77_VDD1V8] on In1.Cu, length 1.1764 mm
+    @(95.9566 mm, 112.2150 mm): Via [/ESP32_Radios (radios/DF/security/watchdog)/BG77_MAIN_TXD] on F.Cu - B.Cu
+[clearance]: Clearance violation (netclass 'Default' clearance 0.1200 mm; actual 0.1129 mm)
+    Rule: netclass 'Default'; error
+    @(192.2500 mm, 52.3200 mm): Pad 2 [Net-(C25-Pad1)] of L2 on F.Cu
+    @(192.1100 mm, 51.9200 mm): Track [Net-(U7-ANT1)] on F.Cu, length 0.1456 mm
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.2450 mm)
+    Rule: board setup constraints hole; error
+    @(24.9900 mm, 131.0000 mm): Pad 1 [/Power (battery, charger, USB-PD, regulators)/BQ25792_REGN] of R161 on F.Cu
+    @(24.9356 mm, 131.6650 mm): Via [CM5_USB2_P] on F.Cu - B.Cu
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.2493 mm)
+    Rule: board setup constraints hole; error
+    @(14.3557 mm, 115.0300 mm): Track [/CM5_Compute (Linux compute/display/kbd)/CM5_KBD_INT] on In1.Cu, length 20.8870 mm
+    @(14.7400 mm, 123.7100 mm): Via [5V_RGB] on F.Cu - B.Cu
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.2462 mm)
+    Rule: board setup constraints hole; error
+    @(104.2750 mm, 102.5250 mm): Pad 45 [unconnected-(U12-RESET_N-Pad45)] of U12 on F.Cu
+    @(104.9310 mm, 102.3830 mm): Via [USIM_GND] on F.Cu - B.Cu
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.2472 mm)
+    Rule: board setup constraints hole; error
+    @(58.6010 mm, 151.7610 mm): Track [/CM5_Compute (Linux compute/display/kbd)/USB3_0_D_P] on F.Cu, length 0.1813 mm
+    @(58.4428 mm, 151.3790 mm): Via [/CM5_Compute (Linux compute/display/kbd)/USB3_0_VBUS] on F.Cu - B.Cu
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.2481 mm)
+    Rule: board setup constraints hole; error
+    @(16.3300 mm, 43.2500 mm): Track [/CM5_Compute (Linux compute/display/kbd)/CM5_KBD_SDA] on In2.Cu, length 31.6077 mm
+    @(19.0738 mm, 41.0480 mm): Via [/CM5_Compute (Linux compute/display/kbd)/GPIO22] on F.Cu - B.Cu
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.2469 mm)
+    Rule: board setup constraints hole; error
+    @(14.7539 mm, 115.9310 mm): Track [/CM5_Compute (Linux compute/display/kbd)/SD_SCLK] on In1.Cu, length 6.2253 mm
+    @(15.1500 mm, 116.0750 mm): Via [USBC_VBUS_OUT] on F.Cu - B.Cu
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.2468 mm)
+    Rule: board setup constraints hole; error
+    @(67.9483 mm, 11.2632 mm): Track [Net-(J2-Pin_18)] on In4.Cu, length 10.0671 mm
+    @(77.9450 mm, 11.6450 mm): Via [CM5_3V3_OUT] on F.Cu - B.Cu
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.2468 mm)
+    Rule: board setup constraints hole; error
+    @(64.9668 mm, 10.2018 mm): Track [Net-(Module1A-GPIO_VREF(1.8v/3.3v_Input))] on In4.Cu, length 10.3802 mm
+    @(72.7100 mm, 9.8200 mm): Via [CM5_3V3_OUT] on F.Cu - B.Cu
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.2474 mm)
+    Rule: board setup constraints hole; error
+    @(68.2500 mm, 33.1500 mm): Via [Net-(J3-Pin_5)] on F.Cu - B.Cu
+    @(67.7500 mm, 33.3013 mm): Via [Net-(J3-Pin_6)] on F.Cu - B.Cu
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.2474 mm)
+    Rule: board setup constraints hole; error
+    @(68.2500 mm, 33.1500 mm): Via [Net-(J3-Pin_5)] on F.Cu - B.Cu
+    @(67.7500 mm, 33.3013 mm): Via [Net-(J3-Pin_6)] on F.Cu - B.Cu
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.2474 mm)
+    Rule: board setup constraints hole; error
+    @(68.2500 mm, 33.1500 mm): Via [Net-(J3-Pin_5)] on F.Cu - B.Cu
+    @(67.7500 mm, 33.3013 mm): Via [Net-(J3-Pin_6)] on F.Cu - B.Cu
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.2474 mm)
+    Rule: board setup constraints hole; error
+    @(68.2500 mm, 33.1500 mm): Via [Net-(J3-Pin_5)] on F.Cu - B.Cu
+    @(67.7500 mm, 33.3013 mm): Via [Net-(J3-Pin_6)] on F.Cu - B.Cu
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.2466 mm)
+    Rule: board setup constraints hole; error
+    @(46.3500 mm, 46.8500 mm): Pad 175 [Net-(J3-Pin_2)] of Module1 on F.Cu
+    @(45.8840 mm, 47.2500 mm): Via [Net-(J3-Pin_3)] on F.Cu - B.Cu
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.2474 mm)
+    Rule: board setup constraints hole; error
+    @(68.2500 mm, 33.1500 mm): Via [Net-(J3-Pin_5)] on F.Cu - B.Cu
+    @(67.7500 mm, 33.3013 mm): Via [Net-(J3-Pin_6)] on F.Cu - B.Cu
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.2474 mm)
+    Rule: board setup constraints hole; error
+    @(68.2500 mm, 33.1500 mm): Via [Net-(J3-Pin_5)] on F.Cu - B.Cu
+    @(67.7500 mm, 33.3013 mm): Via [Net-(J3-Pin_6)] on F.Cu - B.Cu
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.2468 mm)
+    Rule: board setup constraints hole; error
+    @(28.2150 mm, 127.4850 mm): Pad 16 [Net-(U21-TS)] of U21 on F.Cu
+    @(27.3659 mm, 127.3060 mm): Via [I2C_SDA] on F.Cu - B.Cu
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.2469 mm)
+    Rule: board setup constraints hole; error
+    @(39.1539 mm, 19.4819 mm): Track [/CM5_Compute (Linux compute/display/kbd)/LED_nPWR] on In2.Cu, length 37.1860 mm
+    @(73.4900 mm, 19.1000 mm): Via [CM5_3V3_OUT] on F.Cu - B.Cu
+[clearance]: Clearance violation (netclass 'Default' clearance 0.1200 mm; actual 0.1013 mm)
+    Rule: netclass 'Default'; error
+    @(99.0623 mm, 120.3570 mm): Via [GND] on F.Cu - B.Cu
+    @(99.7750 mm, 121.0000 mm): Pad 1 [VSYS] of C130 on F.Cu
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.2482 mm)
+    Rule: board setup constraints hole; error
+    @(202.5200 mm, 10.2500 mm): Pad 1 [/ESP32_Radios (radios/DF/security/watchdog)/NRF52840_DEC4_DEC6_TIE] of C35 on F.Cu
+    @(202.7578 mm, 9.6272 mm): Via [Net-(U6-DEC1)] on F.Cu - B.Cu
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.2462 mm)
+    Rule: board setup constraints hole; error
+    @(104.2750 mm, 102.5250 mm): Pad 45 [unconnected-(U12-RESET_N-Pad45)] of U12 on F.Cu
+    @(104.9310 mm, 102.3830 mm): Via [USIM_GND] on F.Cu - B.Cu
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.2450 mm)
+    Rule: board setup constraints hole; error
+    @(24.9900 mm, 131.0000 mm): Pad 1 [/Power (battery, charger, USB-PD, regulators)/BQ25792_REGN] of R161 on F.Cu
+    @(24.9356 mm, 131.6650 mm): Via [CM5_USB2_P] on F.Cu - B.Cu
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.1944 mm)
+    Rule: board setup constraints hole; error
+    @(21.8150 mm, 132.7750 mm): Pad B12 [GND] of J1 on F.Cu
+    @(22.1250 mm, 133.8500 mm): NPTH pad of J1
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.1944 mm)
+    Rule: board setup constraints hole; error
+    @(28.2150 mm, 132.7750 mm): Pad A12 [GND] of J1 on F.Cu
+    @(27.9050 mm, 133.8500 mm): NPTH pad of J1
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.1944 mm)
+    Rule: board setup constraints hole; error
+    @(28.2150 mm, 132.7750 mm): Pad B1 [GND] of J1 on F.Cu
+    @(27.9050 mm, 133.8500 mm): NPTH pad of J1
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.1944 mm)
+    Rule: board setup constraints hole; error
+    @(21.8150 mm, 132.7750 mm): Pad A1 [GND] of J1 on F.Cu
+    @(22.1250 mm, 133.8500 mm): NPTH pad of J1
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.2468 mm)
+    Rule: board setup constraints hole; error
+    @(28.2150 mm, 127.4850 mm): Pad 16 [Net-(U21-TS)] of U21 on F.Cu
+    @(27.3659 mm, 127.3060 mm): Via [I2C_SDA] on F.Cu - B.Cu
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.2100 mm)
+    Rule: board setup constraints hole; error
+    @(46.3500 mm, 36.8500 mm): Pad 125 [GND] of Module1 on F.Cu
+    @(46.9600 mm, 36.9100 mm): Micro via [Net-(J2-Pin_8)] on F.Cu - In3.Cu
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.2466 mm)
+    Rule: board setup constraints hole; error
+    @(46.3500 mm, 46.8500 mm): Pad 175 [Net-(J3-Pin_2)] of Module1 on F.Cu
+    @(45.8840 mm, 47.2500 mm): Via [Net-(J3-Pin_3)] on F.Cu - B.Cu
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.2466 mm)
+    Rule: board setup constraints hole; error
+    @(46.3500 mm, 47.6500 mm): Pad 179 [GND] of Module1 on F.Cu
+    @(45.8840 mm, 47.2500 mm): Via [Net-(J3-Pin_3)] on F.Cu - B.Cu
+[courtyards_overlap]: Courtyards overlap
+    Rule: board setup constraints courtyard; error
+    @(197.3750 mm, 11.9750 mm): Footprint U6
+    @(202.1100 mm, 8.9100 mm): Footprint C32
+[courtyards_overlap]: Courtyards overlap
+    Rule: board setup constraints courtyard; error
+    @(197.3750 mm, 11.9750 mm): Footprint U6
+    @(192.6400 mm, 8.9100 mm): Footprint C38
+[track_width]: Track width (board setup constraints min width 0.1000 mm; actual 0.0600 mm)
+    Rule: netclass 'Default' (diff pair); error
+    @(49.9359 mm, 37.8900 mm): Track [/CM5_Compute (Linux compute/display/kbd)/USB3_0_RX_P] on F.Cu, length 0.0197 mm
+[track_width]: Track width (board setup constraints min width 0.1000 mm; actual 0.0600 mm)
+    Rule: netclass 'Default' (diff pair); error
+    @(49.9220 mm, 37.8761 mm): Track [/CM5_Compute (Linux compute/display/kbd)/USB3_0_RX_P] on F.Cu, length 0.1218 mm
+[track_width]: Track width (board setup constraints min width 0.1000 mm; actual 0.0720 mm)
+    Rule: netclass 'Default' (diff pair); error
+    @(50.0309 mm, 37.8900 mm): Track [/CM5_Compute (Linux compute/display/kbd)/USB3_0_RX_P] on F.Cu, length 0.0950 mm
+[track_width]: Track width (board setup constraints min width 0.1000 mm; actual 0.0720 mm)
+    Rule: netclass 'Default'; error
+    @(47.2674 mm, 37.0381 mm): Track [Net-(J2-Pin_9)] on F.Cu, length 0.0427 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(48.7838 mm, 37.6768 mm): Track [GND] on F.Cu, length 0.3009 mm
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(111.8750 mm, 88.3250 mm): Segment of J17 on F.Silkscreen
+    @(111.7750 mm, 90.2750 mm): NPTH pad of J17
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(111.8750 mm, 88.3250 mm): Segment of J17 on F.Silkscreen
+    @(113.8350 mm, 88.5250 mm): Pad C3 [USIM_CLK] of J17 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(121.0950 mm, 111.4800 mm): Segment of U16 on F.Silkscreen
+    @(121.1050 mm, 111.6400 mm): Pad 2 [USIM_RST] of U16 on F.Cu
+
+** Found 1 unconnected pads **
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(49.0535 mm, 37.9465 mm): Track [GND] on F.Cu, length 0.0701 mm
+    @(48.7838 mm, 37.6768 mm): Track [GND] on F.Cu, length 0.3009 mm
+
+** Found 0 Footprint errors **
+
+** Ignored checks **
+    - Footprint has no courtyard defined
+    - Track endpoint not centered on via
+    - Tuning profile track geometries
+    - Footprint doesn't match symbol's footprint filters
+    - Footprint component type doesn't match footprint pads
+
+** End of Report **

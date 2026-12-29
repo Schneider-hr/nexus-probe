@@ -1,0 +1,9 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "CM5IO") (type "KiCad") (uri "${KIPRJMOD}/libs/CM5IO.kicad_sym") (options "") (descr "Official Raspberry Pi CM5IO reference KiCad symbols (CM5 module + its real connector/footprint)"))
+	(lib (name "nexus_custom") (type "KiCad") (uri "${KIPRJMOD}/libs/nexus_custom.kicad_sym") (options "") (descr "Reused from v2 4-layer board: ICE40UP5K-SG48I + ADC08100CIMTC-NOPB custom symbols, already datasheet-verified on that board"))
+	(lib (name "nexus_modules") (type "KiCad") (uri "${KIPRJMOD}/libs/nexus_modules.kicad_sym") (options "") (descr "Reused from v2 4-layer board: CC1101_Module symbol+footprint, already verified against the real breakout module"))
+	(lib (name "nexus_v3_radios") (type "KiCad") (uri "${KIPRJMOD}/libs/nexus_v3_radios.kicad_sym") (options "") (descr "New v3 custom symbols: nRF21540, PN7160, SX1276, ADL5513 -- pin data sourced directly from each manufacturer's own current datasheet (Nordic/NXP/Semtech/ADI), see chat log / symbol Description fields for exact source URLs"))
+	(lib (name "nexus_power") (type "KiCad") (uri "${KIPRJMOD}/libs/nexus_power.kicad_sym") (options "") (descr "New v3 custom symbols: BQ25792, TPS25751, TPS62132, TPS62916, TPS7A4700, TPS22992, TLV75712 -- pin data sourced directly from each TI datasheet, see symbol Description fields for exact source URLs and the TLV75912->TLV75712 substitution note"))
+	(lib (name "BG77LA-64-SGNS") (type "KiCad") (uri "${KIPRJMOD}/libs/BG77LA-64-SGNS.kicad_sym") (options "") (descr "Quectel BG77LA-64-SGNS LTE Cat M1/NB-IoT+GNSS cellular module, SnapEDA-sourced symbol+footprint (V6+ KiCad export), 2026-12-23 -- all 94 pin names/numbers independently cross-checked pin-by-pin against Quectel's own BG77_Hardware_Design V1.2 PDF (fetched+text-extracted directly, not a secondary source) and confirmed an exact match before use"))
+)

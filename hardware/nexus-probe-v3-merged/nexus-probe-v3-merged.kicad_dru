@@ -1,0 +1,4 @@
+(version 1)
+(rule "U16_ESD_datasheet_pitch_exception"
+	(condition "A.Reference == 'U16' && B.Reference == 'U16'")
+	(constraint clearance (min 0.09mm)))

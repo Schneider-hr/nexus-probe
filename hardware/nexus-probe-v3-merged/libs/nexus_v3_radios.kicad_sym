@@ -1,0 +1,1747 @@
+(kicad_symbol_lib
+	(version 20231120)
+	(generator "nexus_v3_radios_builder")
+	(generator_version "10.0")
+	(symbol "NRF21540-QDAA"
+		(pin_names (offset 0.508))
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "U"
+			(at -17.78 16.51 0)
+			(show_name no)(do_not_autoplace no)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "NRF21540-QDAA"
+			(at -17.78 19.05 0)
+			(show_name no)(do_not_autoplace no)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Package_DFN_QFN:UQFN-16-1EP_4x4mm_P0.65mm_EP2.6x2.6mm"
+			(at 0 21.59 0)
+			(show_name no)(do_not_autoplace no)(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Datasheet" "https://docs.nordicsemi.com/bundle/ps_nrf21540/page/chapters/hw_layout/pin/doc/frontpage.html"
+			(at 0 21.59 0)
+			(show_name no)(do_not_autoplace no)(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Description" "Nordic RF front-end module (PA/LNA), QFN16+DAP. DAP (exposed pad, pin 17) = VSS, not separately pinned here -- tie to ground plane. Pin-control mode assumed (SCK/MOSI/MISO/CSN = optional SPI register-control interface, NOT used in this design -- CSN should be tied high per Nordic guidance when pin-control mode is used; flagged as an open item to confirm against Nordic's reference circuitry schematic). EP/pad dimension CORRECTED this session: real Nordic 'QFN dimensions' Table 13 (D2/E2 exposed-pad rows, Product Specification -- the v1.2 PDF itself is no longer directly fetchable from infocenter.nordicsemi.com, a text-extractable copy of PS v1.0 was used instead; the mechanical/package section is standard and not expected to differ between v1.0 and v1.2 of an already-qualified QFN package, but this substitution is flagged honestly) gives EP = 2.55mm min / 2.65mm nom / 2.75mm max (square) -- the previous EP2.5x2.5mm footprint was below the real datasheet's own minimum spec; switched to the closest real KiCad stock footprint, EP2.6x2.6mm, which falls inside the real min-max band."
+			(at 0 21.59 0)
+			(show_name no)(do_not_autoplace no)(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "MPN" "nRF21540-QDAA-R7"
+			(at 0 21.59 0)
+			(show_name no)(do_not_autoplace no)(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(symbol "NRF21540-QDAA_0_1"
+			(rectangle
+				(start -17.78 13.97) (end 17.78 -6.35)
+				(stroke (width 0.254) (type default))
+				(fill (type background))
+			)
+		)
+		(symbol "NRF21540-QDAA_1_1"
+			(pin power_in line
+				(at -22.86 12.7 0)
+				(length 5.08)
+				(name "VSS"
+					(effects (font (size 1.016 1.016)))
+				)
+				(number "1"
+					(effects (font (size 1.016 1.016)))
+				)
+			)
+			(pin power_in line
+				(at -22.86 10.16 0)
+				(length 5.08)
+				(name "VDD"
+					(effects (font (size 1.016 1.016)))
+				)
+				(number "5"
+					(effects (font (size 1.016 1.016)))
+				)
+			)
+			(pin power_in line
+				(at -22.86 7.62 0)
+				(length 5.08)
+				(name "VDD"
+					(effects (font (size 1.016 1.016)))
+				)
+				(number "6"
+					(effects (font (size 1.016 1.016)))
+				)
+			)
+			(pin input line
+				(at -22.86 5.08 0)
+				(length 5.08)
+				(name "MODE"
+					(effects (font (size 1.016 1.016)))
+				)
+				(number "4"
+					(effects (font (size 1.016 1.016)))
+				)
+			)
+			(pin input line
+				(at -22.86 2.54 0)
+				(length 5.08)
+				(name "RX_EN"
+					(effects (font (size 1.016 1.016)))
+				)
+				(number "7"
+					(effects (font (size 1.016 1.016)))
+				)
+			)
+			(pin input line
+				(at -22.86 0.0 0)
+				(length 5.08)
+				(name "TX_EN"
+					(effects (font (size 1.016 1.016)))
+				)
+				(number "9"
+					(effects (font (size 1.016 1.016)))
+				)
+			)
+			(pin input line
+				(at -22.86 -2.54 0)
+				(length 5.08)
+				(name "PDN"
+					(effects (font (size 1.016 1.016)))
+				)
+				(number "11"
+					(effects (font (size 1.016 1.016)))
+				)
+			)
+			(pin input line
+				(at -22.86 -5.08 0)
+				(length 5.08)
+				(name "ANT_SEL"
+					(effects (font (size 1.016 1.016)))
+				)
+				(number "8"
+					(effects (font (size 1.016 1.016)))
+				)
+			)
+			(pin passive line
+				(at 22.86 12.7 180)
+				(length 5.08)
+				(name "ANT1"
+					(effects (font (size 1.016 1.016)))
+				)
+				(number "2"
+					(effects (font (size 1.016 1.016)))
+				)
+			)
+			(pin passive line
+				(at 22.86 10.16 180)
+				(length 5.08)
+				(name "ANT2"
+					(effects (font (size 1.016 1.016)))
+				)
+				(number "3"
+					(effects (font (size 1.016 1.016)))
+				)
+			)
+			(pin passive line
+				(at 22.86 7.62 180)
+				(length 5.08)
+				(name "TRX"
+					(effects (font (size 1.016 1.016)))
+				)
+				(number "10"
+					(effects (font (size 1.016 1.016)))
+				)
+			)
+			(pin input line
+				(at 22.86 5.08 180)
+				(length 5.08)
+				(name "SCK"
+					(effects (font (size 1.016 1.016)))
+				)
+				(number "12"
+					(effects (font (size 1.016 1.016)))
+				)
+			)
+			(pin input line
+				(at 22.86 2.54 180)
+				(length 5.08)
+				(name "MOSI"
+					(effects (font (size 1.016 1.016)))
+				)
+				(number "13"
+					(effects (font (size 1.016 1.016)))
+				)
+			)
+			(pin output line
+				(at 22.86 0.0 180)
+				(length 5.08)
+				(name "MISO"
+					(effects (font (size 1.016 1.016)))
+				)
+				(number "14"
+					(effects (font (size 1.016 1.016)))
+				)
+			)
+			(pin input line
+				(at 22.86 -2.54 180)
+				(length 5.08)
+				(name "CSN"
+					(effects (font (size 1.016 1.016)))
+				)
+				(number "15"
+					(effects (font (size 1.016 1.016)))
+				)
+			)
+			(pin power_in line
+				(at 22.86 -5.08 180)
+				(length 5.08)
+				(name "VSS"
+					(effects (font (size 1.016 1.016)))
+				)
+				(number "16"
+					(effects (font (size 1.016 1.016)))
+				)
+			)
+		)
+	)
+	(symbol "PN7160A1HN"
+		(pin_names (offset 0.508))
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "U"
+			(at -17.78 36.83 0)
+			(show_name no)(do_not_autoplace no)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "PN7160A1HN"
+			(at -17.78 39.37 0)
+			(show_name no)(do_not_autoplace no)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Package_DFN_QFN:HVQFN-40-1EP_6x6mm_P0.5mm_EP4.1x4.1mm"
+			(at 0 41.91 0)
+			(show_name no)(do_not_autoplace no)(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Datasheet" "https://www.nxp.com/docs/en/data-sheet/PN7160_PN7161.pdf"
+			(at 0 41.91 0)
+			(show_name no)(do_not_autoplace no)(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Description" "NXP NFC controller, HVQFN40. Host interface pins (HIF1-4) are shared I2C/SPI per EEPROM config -- this design uses I2C mode: HIF3=SDA, HIF4=SCL, HIF1/HIF2 are then static I2C address-select pins (tie to GND/VDD per desired 7-bit address, NOT GPIOs). Center pad (pin 41, VSS) not separately pinned -- tie to ground plane. EP/pad dimension CONFIRMED this session directly against NXP's own real SOT618-1 package-outline PDF (nxp.com/docs/en/package-information/SOT618-1.pdf, Issue date 25 Nov 2022, real text-extractable dimension table): Dh/Eh = 3.95mm min / 4.10mm nom / 4.25mm max (square), body D/E = 5.9/6.0/6.1mm, pitch e=0.5mm BSC -- the existing EP4.1x4.1mm footprint is an EXACT match to the real nominal value, no change needed."
+			(at 0 41.91 0)
+			(show_name no)(do_not_autoplace no)(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "MPN" "PN7160A1HN/C1,55"
+			(at 0 41.91 0)
+			(show_name no)(do_not_autoplace no)(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(symbol "PN7160A1HN_0_1"
+			(rectangle
+				(start -17.78 34.29) (end 17.78 -29.21)
+				(stroke (width 0.254) (type default))
+				(fill (type background))
+			)
+		)
+		(symbol "PN7160A1HN_1_1"
+			(pin bidirectional line
+				(at -22.86 33.02 0)
+				(length 5.08)
+				(name "HIF1_ADR0_NSS"
+					(effects (font (size 1.016 1.016)))
+				)
+				(number "1"
+					(effects (font (size 1.016 1.016)))
+				)
+			)
+			(pin bidirectional line
+				(at -22.86 30.48 0)
+				(length 5.08)
+				(name "HIF2_ADR1_MOSI"
+					(effects (font (size 1.016 1.016)))
+				)
+				(number "3"
+					(effects (font (size 1.016 1.016)))
+				)
+			)
+			(pin bidirectional line
+				(at -22.86 27.94 0)
+				(length 5.08)
+				(name "HIF3_SDA_MISO"
+					(effects (font (size 1.016 1.016)))
+				)
+				(number "5"
+					(effects (font (size 1.016 1.016)))
+				)
+			)
+			(pin bidirectional line
+				(at -22.86 25.4 0)
+				(length 5.08)
+				(name "HIF4_SCL_SCK"
+					(effects (font (size 1.016 1.016)))
+				)
+				(number "7"
+					(effects (font (size 1.016 1.016)))
+				)
+			)
+			(pin output line
+				(at -22.86 22.86 0)
+				(length 5.08)
+				(name "IRQ"
+					(effects (font (size 1.016 1.016)))
+				)
+				(number "8"
+					(effects (font (size 1.016 1.016)))
+				)
+			)
+			(pin input line
+				(at -22.86 20.32 0)
+				(length 5.08)
+				(name "DWL_REQ"
+					(effects (font (size 1.016 1.016)))
+				)
+				(number "2"
+					(effects (font (size 1.016 1.016)))
+				)
+			)
+			(pin input line
+				(at -22.86 17.78 0)
+				(length 5.08)
+				(name "VEN"
+					(effects (font (size 1.016 1.016)))
+				)
+				(number "10"
+					(effects (font (size 1.016 1.016)))
+				)
+			)
+			(pin input line
+				(at -22.86 15.24 0)
+				(length 5.08)
+				(name "WKUP_REQ"
+					(effects (font (size 1.016 1.016)))
+				)
+				(number "39"
+					(effects (font (size 1.016 1.016)))
+				)
+			)
+			(pin input line
+				(at -22.86 12.7 0)
+				(length 5.08)
+				(name "NFC_CLK_XTAL1"
+					(effects (font (size 1.016 1.016)))
+				)
+				(number "30"
+					(effects (font (size 1.016 1.016)))
+				)
+			)
+			(pin output line
+				(at -22.86 10.16 0)
+				(length 5.08)
+				(name "XTAL2"
+					(effects (font (size 1.016 1.016)))
+				)
+				(number "29"
+					(effects (font (size 1.016 1.016)))
+				)
+			)
+			(pin output line
+				(at -22.86 7.62 0)
+				(length 5.08)
+				(name "DCDC_EN"
+					(effects (font (size 1.016 1.016)))
+				)
+				(number "37"
+					(effects (font (size 1.016 1.016)))
+				)
+			)
+			(pin output line
+				(at -22.86 5.08 0)
+				(length 5.08)
+				(name "CLK_REQ"
+					(effects (font (size 1.016 1.016)))
+				)
+				(number "40"
+					(effects (font (size 1.016 1.016)))
+				)
+			)
+			(pin power_in line
+				(at -22.86 2.54 0)
+				(length 5.08)
+				(name "VSS_PAD"
+					(effects (font (size 1.016 1.016)))
+				)
+				(number "4"
+					(effects (font (size 1.016 1.016)))
+				)
+			)
+			(pin power_in line
+				(at -22.86 0.0 0)
+				(length 5.08)
+				(name "VDD_PAD"
+					(effects (font (size 1.016 1.016)))
+				)
+				(number "6"
+					(effects (font (size 1.016 1.016)))
+				)
+			)
+			(pin power_in line
+				(at -22.86 -2.54 0)
+				(length 5.08)
+				(name "VSS_A"
+					(effects (font (size 1.016 1.016)))
+				)
+				(number "9"
+					(effects (font (size 1.016 1.016)))
+				)
+			)
+			(pin passive line
+				(at 22.86 33.02 180)
+				(length 5.08)
+				(name "ANT1"
+					(effects (font (size 1.016 1.016)))
+				)
+				(number "23"
+					(effects (font (size 1.016 1.016)))
+				)
+			)
+			(pin passive line
+				(at 22.86 30.48 180)
+				(length 5.08)
+				(name "ANT2"
+					(effects (font (size 1.016 1.016)))
+				)
+				(number "24"
+					(effects (font (size 1.016 1.016)))
+				)
+			)
+			(pin passive line
+				(at 22.86 27.94 180)
+				(length 5.08)
+				(name "RXN"
+					(effects (font (size 1.016 1.016)))
+				)
+				(number "15"
+					(effects (font (size 1.016 1.016)))
+				)
+			)
+			(pin passive line
+				(at 22.86 25.4 180)
+				(length 5.08)
+				(name "RXP"
+					(effects (font (size 1.016 1.016)))
+				)
+				(number "16"
+					(effects (font (size 1.016 1.016)))
+				)
+			)
+			(pin output line
+				(at 22.86 22.86 180)
+				(length 5.08)
+				(name "TX2"
+					(effects (font (size 1.016 1.016)))
+				)
+				(number "19"
+					(effects (font (size 1.016 1.016)))
+				)
+			)
+			(pin output line
+				(at 22.86 20.32 180)
+				(length 5.08)
+				(name "TX1"
+					(effects (font (size 1.016 1.016)))
+				)
+				(number "21"
+					(effects (font (size 1.016 1.016)))
+				)
+			)
+			(pin power_in line
+				(at 22.86 17.78 180)
+				(length 5.08)
+				(name "VBAT2"
+					(effects (font (size 1.016 1.016)))
+				)
+				(number "12"
+					(effects (font (size 1.016 1.016)))
+				)
+			)
+			(pin power_in line
+				(at 22.86 15.24 180)
+				(length 5.08)
+				(name "VBAT"
+					(effects (font (size 1.016 1.016)))
+				)
+				(number "28"
+					(effects (font (size 1.016 1.016)))
+				)
+			)
+			(pin power_in line
+				(at 22.86 12.7 180)
+				(length 5.08)
+				(name "VDD_UP"
+					(effects (font (size 1.016 1.016)))
+				)
+				(number "13"
+					(effects (font (size 1.016 1.016)))
+				)
+			)
+			(pin power_in line
+				(at 22.86 10.16 180)
+				(length 5.08)
+				(name "VDD_TX"
+					(effects (font (size 1.016 1.016)))
+				)
+				(number "14"
+					(effects (font (size 1.016 1.016)))
+				)
+			)
+			(pin power_in line
+				(at 22.86 7.62 180)
+				(length 5.08)
+				(name "VDD_VMID"
+					(effects (font (size 1.016 1.016)))
+				)
+				(number "17"
+					(effects (font (size 1.016 1.016)))
+				)
+			)
+			(pin power_in line
+				(at 22.86 5.08 180)
+				(length 5.08)
+				(name "TVDD_IN"
+					(effects (font (size 1.016 1.016)))
+				)
+				(number "18"
+					(effects (font (size 1.016 1.016)))
+				)
+			)
+			(pin power_in line
+				(at 22.86 2.54 180)
+				(length 5.08)
+				(name "VSS_TX"
+					(effects (font (size 1.016 1.016)))
+				)
+				(number "20"
+					(effects (font (size 1.016 1.016)))
+				)
+			)
+			(pin power_in line
+				(at 22.86 0.0 180)
+				(length 5.08)
+				(name "TVDD_IN2"
+					(effects (font (size 1.016 1.016)))
+				)
+				(number "22"
+					(effects (font (size 1.016 1.016)))
+				)
+			)
+			(pin power_in line
+				(at 22.86 -2.54 180)
+				(length 5.08)
+				(name "VDD_HF"
+					(effects (font (size 1.016 1.016)))
+				)
+				(number "25"
+					(effects (font (size 1.016 1.016)))
+				)
+			)
+			(pin power_in line
+				(at 22.86 -5.08 180)
+				(length 5.08)
+				(name "VDD_A"
+					(effects (font (size 1.016 1.016)))
+				)
+				(number "26"
+					(effects (font (size 1.016 1.016)))
+				)
+			)
+			(pin power_in line
+				(at 22.86 -7.62 180)
+				(length 5.08)
+				(name "VDD"
+					(effects (font (size 1.016 1.016)))
+				)
+				(number "27"
+					(effects (font (size 1.016 1.016)))
+				)
+			)
+			(pin power_in line
+				(at 22.86 -10.16 180)
+				(length 5.08)
+				(name "VDD_D"
+					(effects (font (size 1.016 1.016)))
+				)
+				(number "31"
+					(effects (font (size 1.016 1.016)))
+				)
+			)
+			(pin no_connect line
+				(at 22.86 -12.7 180)
+				(length 5.08)
+				(name "NC_ic"
+					(effects (font (size 1.016 1.016)))
+				)
+				(number "11"
+					(effects (font (size 1.016 1.016)))
+				)
+			)
+			(pin no_connect line
+				(at 22.86 -15.24 180)
+				(length 5.08)
+				(name "NC_ic2"
+					(effects (font (size 1.016 1.016)))
+				)
+				(number "38"
+					(effects (font (size 1.016 1.016)))
+				)
+			)
+			(pin no_connect line
+				(at 22.86 -17.78 180)
+				(length 5.08)
+				(name "NC1"
+					(effects (font (size 1.016 1.016)))
+				)
+				(number "32"
+					(effects (font (size 1.016 1.016)))
+				)
+			)
+			(pin no_connect line
+				(at 22.86 -20.32 180)
+				(length 5.08)
+				(name "NC2"
+					(effects (font (size 1.016 1.016)))
+				)
+				(number "33"
+					(effects (font (size 1.016 1.016)))
+				)
+			)
+			(pin no_connect line
+				(at 22.86 -22.86 180)
+				(length 5.08)
+				(name "NC3"
+					(effects (font (size 1.016 1.016)))
+				)
+				(number "34"
+					(effects (font (size 1.016 1.016)))
+				)
+			)
+			(pin no_connect line
+				(at 22.86 -25.4 180)
+				(length 5.08)
+				(name "NC4"
+					(effects (font (size 1.016 1.016)))
+				)
+				(number "35"
+					(effects (font (size 1.016 1.016)))
+				)
+			)
+			(pin no_connect line
+				(at 22.86 -27.94 180)
+				(length 5.08)
+				(name "NC5"
+					(effects (font (size 1.016 1.016)))
+				)
+				(number "36"
+					(effects (font (size 1.016 1.016)))
+				)
+			)
+		)
+	)
+	(symbol "SX1276IMLTRT"
+		(pin_names (offset 0.508))
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "U"
+			(at -17.78 26.669999999999998 0)
+			(show_name no)(do_not_autoplace no)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "SX1276IMLTRT"
+			(at -17.78 29.21 0)
+			(show_name no)(do_not_autoplace no)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Package_DFN_QFN:QFN-28-1EP_6x6mm_P0.65mm_EP4.8x4.8mm"
+			(at 0 31.75 0)
+			(show_name no)(do_not_autoplace no)(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Datasheet" "https://www.semtech.com/products/wireless-rf/lora-core/sx1276 (DS_SX1276-7-8-9_W_APP_V7.pdf, Rev 7, May 2020)"
+			(at 0 31.75 0)
+			(show_name no)(do_not_autoplace no)(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Description" "Semtech LoRa transceiver, 137-1020MHz, QFN28+EP. Pin 21 (RFI_HF)/22 (RFO_HF) are GND on the SX1276/77/79 variants (band-1 HF input unused on this part family per the datasheet's own per-variant pin table) -- left as inputs/outputs here per the generic pin function column, but tie to GND per the SX1276-specific column if the exact ordering variant confirms it. EP/pad dimension CORRECTED this session: real Semtech package outline drawing (same Rev 7 datasheet, Sec 6.1 Figure 57, real dimension table, directly read from the rendered drawing) gives D1/E1 (exposed pad) = 4.65mm min / 4.80mm nom / 4.90mm max (square), body D/E = 5.9/6.0/6.1mm, pitch e=0.65mm BSC -- the previous EP4.25x4.25mm footprint was below the real datasheet's own minimum spec; switched to the real KiCad stock footprint EP4.8x4.8mm, an EXACT match to the real nominal value."
+			(at 0 31.75 0)
+			(show_name no)(do_not_autoplace no)(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "MPN" "SX1276IMLTRT"
+			(at 0 31.75 0)
+			(show_name no)(do_not_autoplace no)(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(symbol "SX1276IMLTRT_0_1"
+			(rectangle
+				(start -17.78 24.13) (end 17.78 -19.05)
+				(stroke (width 0.254) (type default))
+				(fill (type background))
+			)
+		)
+		(symbol "SX1276IMLTRT_1_1"
+			(pin input line
+				(at -22.86 22.86 0)
+				(length 5.08)
+				(name "NSS"
+					(effects (font (size 1.016 1.016)))
+				)
+				(number "19"
+					(effects (font (size 1.016 1.016)))
+				)
+			)
+			(pin input line
+				(at -22.86 20.32 0)
+				(length 5.08)
+				(name "SCK"
+					(effects (font (size 1.016 1.016)))
+				)
+				(number "16"
+					(effects (font (size 1.016 1.016)))
+				)
+			)
+			(pin input line
+				(at -22.86 17.78 0)
+				(length 5.08)
+				(name "MOSI"
+					(effects (font (size 1.016 1.016)))
+				)
+				(number "18"
+					(effects (font (size 1.016 1.016)))
+				)
+			)
+			(pin output line
+				(at -22.86 15.24 0)
+				(length 5.08)
+				(name "MISO"
+					(effects (font (size 1.016 1.016)))
+				)
+				(number "17"
+					(effects (font (size 1.016 1.016)))
+				)
+			)
+			(pin bidirectional line
+				(at -22.86 12.7 0)
+				(length 5.08)
+				(name "NRESET"
+					(effects (font (size 1.016 1.016)))
+				)
+				(number "7"
+					(effects (font (size 1.016 1.016)))
+				)
+			)
+			(pin bidirectional line
+				(at -22.86 10.16 0)
+				(length 5.08)
+				(name "DIO0"
+					(effects (font (size 1.016 1.016)))
+				)
+				(number "8"
+					(effects (font (size 1.016 1.016)))
+				)
+			)
+			(pin bidirectional line
+				(at -22.86 7.62 0)
+				(length 5.08)
+				(name "DIO1_DCLK"
+					(effects (font (size 1.016 1.016)))
+				)
+				(number "9"
+					(effects (font (size 1.016 1.016)))
+				)
+			)
+			(pin bidirectional line
+				(at -22.86 5.08 0)
+				(length 5.08)
+				(name "DIO2_DATA"
+					(effects (font (size 1.016 1.016)))
+				)
+				(number "10"
+					(effects (font (size 1.016 1.016)))
+				)
+			)
+			(pin bidirectional line
+				(at -22.86 2.54 0)
+				(length 5.08)
+				(name "DIO3"
+					(effects (font (size 1.016 1.016)))
+				)
+				(number "11"
+					(effects (font (size 1.016 1.016)))
+				)
+			)
+			(pin bidirectional line
+				(at -22.86 0.0 0)
+				(length 5.08)
+				(name "DIO4"
+					(effects (font (size 1.016 1.016)))
+				)
+				(number "12"
+					(effects (font (size 1.016 1.016)))
+				)
+			)
+			(pin bidirectional line
+				(at -22.86 -2.54 0)
+				(length 5.08)
+				(name "DIO5"
+					(effects (font (size 1.016 1.016)))
+				)
+				(number "13"
+					(effects (font (size 1.016 1.016)))
+				)
+			)
+			(pin output line
+				(at -22.86 -5.08 0)
+				(length 5.08)
+				(name "RXTX_RFMOD"
+					(effects (font (size 1.016 1.016)))
+				)
+				(number "20"
+					(effects (font (size 1.016 1.016)))
+				)
+			)
+			(pin input line
+				(at 22.86 22.86 180)
+				(length 5.08)
+				(name "RFI_LF"
+					(effects (font (size 1.016 1.016)))
+				)
+				(number "1"
+					(effects (font (size 1.016 1.016)))
+				)
+			)
+			(pin input line
+				(at 22.86 20.32 180)
+				(length 5.08)
+				(name "RFI_HF"
+					(effects (font (size 1.016 1.016)))
+				)
+				(number "21"
+					(effects (font (size 1.016 1.016)))
+				)
+			)
+			(pin output line
+				(at 22.86 17.78 180)
+				(length 5.08)
+				(name "RFO_LF"
+					(effects (font (size 1.016 1.016)))
+				)
+				(number "28"
+					(effects (font (size 1.016 1.016)))
+				)
+			)
+			(pin output line
+				(at 22.86 15.24 180)
+				(length 5.08)
+				(name "RFO_HF"
+					(effects (font (size 1.016 1.016)))
+				)
+				(number "22"
+					(effects (font (size 1.016 1.016)))
+				)
+			)
+			(pin output line
+				(at 22.86 12.7 180)
+				(length 5.08)
+				(name "PA_BOOST"
+					(effects (font (size 1.016 1.016)))
+				)
+				(number "27"
+					(effects (font (size 1.016 1.016)))
+				)
+			)
+			(pin bidirectional line
+				(at 22.86 10.16 180)
+				(length 5.08)
+				(name "XTA"
+					(effects (font (size 1.016 1.016)))
+				)
+				(number "5"
+					(effects (font (size 1.016 1.016)))
+				)
+			)
+			(pin bidirectional line
+				(at 22.86 7.62 180)
+				(length 5.08)
+				(name "XTB"
+					(effects (font (size 1.016 1.016)))
+				)
+				(number "6"
+					(effects (font (size 1.016 1.016)))
+				)
+			)
+			(pin power_out line
+				(at 22.86 5.08 180)
+				(length 5.08)
+				(name "VR_ANA"
+					(effects (font (size 1.016 1.016)))
+				)
+				(number "2"
+					(effects (font (size 1.016 1.016)))
+				)
+			)
+			(pin power_out line
+				(at 22.86 2.54 180)
+				(length 5.08)
+				(name "VR_DIG"
+					(effects (font (size 1.016 1.016)))
+				)
+				(number "4"
+					(effects (font (size 1.016 1.016)))
+				)
+			)
+			(pin power_out line
+				(at 22.86 0.0 180)
+				(length 5.08)
+				(name "VR_PA"
+					(effects (font (size 1.016 1.016)))
+				)
+				(number "25"
+					(effects (font (size 1.016 1.016)))
+				)
+			)
+			(pin power_in line
+				(at 22.86 -2.54 180)
+				(length 5.08)
+				(name "VBAT_ANA"
+					(effects (font (size 1.016 1.016)))
+				)
+				(number "3"
+					(effects (font (size 1.016 1.016)))
+				)
+			)
+			(pin power_in line
+				(at 22.86 -5.08 180)
+				(length 5.08)
+				(name "VBAT_DIG"
+					(effects (font (size 1.016 1.016)))
+				)
+				(number "14"
+					(effects (font (size 1.016 1.016)))
+				)
+			)
+			(pin power_in line
+				(at 22.86 -7.62 180)
+				(length 5.08)
+				(name "VBAT_RF"
+					(effects (font (size 1.016 1.016)))
+				)
+				(number "24"
+					(effects (font (size 1.016 1.016)))
+				)
+			)
+			(pin power_in line
+				(at 22.86 -10.16 180)
+				(length 5.08)
+				(name "GND_EP"
+					(effects (font (size 1.016 1.016)))
+				)
+				(number "0"
+					(effects (font (size 1.016 1.016)))
+				)
+			)
+			(pin power_in line
+				(at 22.86 -12.7 180)
+				(length 5.08)
+				(name "GND15"
+					(effects (font (size 1.016 1.016)))
+				)
+				(number "15"
+					(effects (font (size 1.016 1.016)))
+				)
+			)
+			(pin power_in line
+				(at 22.86 -15.24 180)
+				(length 5.08)
+				(name "GND23"
+					(effects (font (size 1.016 1.016)))
+				)
+				(number "23"
+					(effects (font (size 1.016 1.016)))
+				)
+			)
+			(pin power_in line
+				(at 22.86 -17.78 180)
+				(length 5.08)
+				(name "GND26"
+					(effects (font (size 1.016 1.016)))
+				)
+				(number "26"
+					(effects (font (size 1.016 1.016)))
+				)
+			)
+		)
+	)
+	(symbol "ADL5513ACPZ"
+		(pin_names (offset 0.508))
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "U"
+			(at -17.78 19.05 0)
+			(show_name no)(do_not_autoplace no)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "ADL5513ACPZ"
+			(at -17.78 21.590000000000003 0)
+			(show_name no)(do_not_autoplace no)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Package_CSP:LFCSP-16-1EP_3x3mm_P0.5mm_EP1.5x1.5mm"
+			(at 0 24.130000000000003 0)
+			(show_name no)(do_not_autoplace no)(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Datasheet" "https://www.analog.com/media/en/technical-documentation/data-sheets/adl5513.pdf"
+			(at 0 24.130000000000003 0)
+			(show_name no)(do_not_autoplace no)(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Description" "Analog Devices 1MHz-4GHz 80dB log power detector, LFCSP16+EPAD. EPAD (exposed pad, pin 17 here) is internally tied to COMM -- solder to a low-impedance ground plane. For RSSI/measurement mode (as used in this DF front-end), VSET (pin 11) must be shorted to VOUT (pin 12) per the datasheet's own application note -- NOT left floating. TADJ (pin 9) has dual PWDN function: logic-high (VPOS-0.3V) disables the device. EP/pad dimension CONFIRMED this session against a real ADI outline drawing (Figure 18, package code CP-16-3, '*COMPLIANT TO JEDEC MO-220-VEED-2 EXCEPT FOR EXPOSED PAD DIMENSION'): EP = 1.35mm min / 1.50mm nom SQ / 1.65mm max -- the existing EP1.5x1.5mm footprint is an EXACT match to the real nominal value. Caveat: ADI's main analog.com domain was unreachable from this session's network (repeated timeouts on every analog.com URL tried) -- the drawing used is from a 2008 'Preliminary Technical Data' Rev. PrA copy (mirror), not independently re-confirmed against the current Rev. B datasheet; package mechanical outlines essentially never change post-qualification, but this is flagged honestly rather than silently presented as a current-rev confirmation."
+			(at 0 24.130000000000003 0)
+			(show_name no)(do_not_autoplace no)(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "MPN" "ADL5513ACPZ-R7"
+			(at 0 24.130000000000003 0)
+			(show_name no)(do_not_autoplace no)(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(symbol "ADL5513ACPZ_0_1"
+			(rectangle
+				(start -17.78 16.51) (end 17.78 -11.43)
+				(stroke (width 0.254) (type default))
+				(fill (type background))
+			)
+		)
+		(symbol "ADL5513ACPZ_1_1"
+			(pin power_in line
+				(at -22.86 15.24 0)
+				(length 5.08)
+				(name "VPOS"
+					(effects (font (size 1.016 1.016)))
+				)
+				(number "1"
+					(effects (font (size 1.016 1.016)))
+				)
+			)
+			(pin power_in line
+				(at -22.86 12.7 0)
+				(length 5.08)
+				(name "VPOS2"
+					(effects (font (size 1.016 1.016)))
+				)
+				(number "4"
+					(effects (font (size 1.016 1.016)))
+				)
+			)
+			(pin power_in line
+				(at -22.86 10.16 0)
+				(length 5.08)
+				(name "COMM"
+					(effects (font (size 1.016 1.016)))
+				)
+				(number "10"
+					(effects (font (size 1.016 1.016)))
+				)
+			)
+			(pin input line
+				(at -22.86 7.62 0)
+				(length 5.08)
+				(name "TADJ_PWDN"
+					(effects (font (size 1.016 1.016)))
+				)
+				(number "9"
+					(effects (font (size 1.016 1.016)))
+				)
+			)
+			(pin input line
+				(at -22.86 5.08 0)
+				(length 5.08)
+				(name "VSET"
+					(effects (font (size 1.016 1.016)))
+				)
+				(number "11"
+					(effects (font (size 1.016 1.016)))
+				)
+			)
+			(pin input line
+				(at 22.86 15.24 180)
+				(length 5.08)
+				(name "INHI"
+					(effects (font (size 1.016 1.016)))
+				)
+				(number "2"
+					(effects (font (size 1.016 1.016)))
+				)
+			)
+			(pin passive line
+				(at 22.86 12.7 180)
+				(length 5.08)
+				(name "INLO"
+					(effects (font (size 1.016 1.016)))
+				)
+				(number "3"
+					(effects (font (size 1.016 1.016)))
+				)
+			)
+			(pin output line
+				(at 22.86 10.16 180)
+				(length 5.08)
+				(name "VOUT"
+					(effects (font (size 1.016 1.016)))
+				)
+				(number "12"
+					(effects (font (size 1.016 1.016)))
+				)
+			)
+			(pin passive line
+				(at 22.86 7.62 180)
+				(length 5.08)
+				(name "CLPF"
+					(effects (font (size 1.016 1.016)))
+				)
+				(number "14"
+					(effects (font (size 1.016 1.016)))
+				)
+			)
+			(pin no_connect line
+				(at 22.86 5.08 180)
+				(length 5.08)
+				(name "NC1"
+					(effects (font (size 1.016 1.016)))
+				)
+				(number "5"
+					(effects (font (size 1.016 1.016)))
+				)
+			)
+			(pin no_connect line
+				(at 22.86 2.54 180)
+				(length 5.08)
+				(name "NC2"
+					(effects (font (size 1.016 1.016)))
+				)
+				(number "6"
+					(effects (font (size 1.016 1.016)))
+				)
+			)
+			(pin no_connect line
+				(at 22.86 0.0 180)
+				(length 5.08)
+				(name "NC3"
+					(effects (font (size 1.016 1.016)))
+				)
+				(number "7"
+					(effects (font (size 1.016 1.016)))
+				)
+			)
+			(pin no_connect line
+				(at 22.86 -2.54 180)
+				(length 5.08)
+				(name "NC4"
+					(effects (font (size 1.016 1.016)))
+				)
+				(number "8"
+					(effects (font (size 1.016 1.016)))
+				)
+			)
+			(pin no_connect line
+				(at 22.86 -5.08 180)
+				(length 5.08)
+				(name "NC5"
+					(effects (font (size 1.016 1.016)))
+				)
+				(number "13"
+					(effects (font (size 1.016 1.016)))
+				)
+			)
+			(pin no_connect line
+				(at 22.86 -7.62 180)
+				(length 5.08)
+				(name "NC6"
+					(effects (font (size 1.016 1.016)))
+				)
+				(number "15"
+					(effects (font (size 1.016 1.016)))
+				)
+			)
+			(pin no_connect line
+				(at 22.86 -10.16 180)
+				(length 5.08)
+				(name "NC7"
+					(effects (font (size 1.016 1.016)))
+				)
+				(number "16"
+					(effects (font (size 1.016 1.016)))
+				)
+			)
+		)
+	)
+	(symbol "SE050C1HQ1Z01SCZ"
+		(pin_names (offset 0.508))
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "U"
+			(at -20.32 26.669999999999998 0)
+			(show_name no)(do_not_autoplace no)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "SE050C1HQ1Z01SCZ"
+			(at -20.32 29.21 0)
+			(show_name no)(do_not_autoplace no)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Package_DFN_QFN:UQFN-20-1EP_3x3mm_P0.4mm_EP1.85x1.85mm"
+			(at 0 31.75 0)
+			(show_name no)(do_not_autoplace no)(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Datasheet" "https://www.nxp.com/docs/en/data-sheet/SE050-DATASHEET.pdf"
+			(at 0 31.75 0)
+			(show_name no)(do_not_autoplace no)(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Description" "NXP EdgeLock SE050C1 Plug & Trust secure element, HX2QFN20 package (SOT1969-1), 3x3x0.32mm, 0.4mm pitch -- real pin table from NXP's own current datasheet (Rev 3.8, 18-Oct-2023), Table 5 'Pin description HX2QFN20', fetched and PyMuPDF-extracted directly this session (www.nxp.com/docs/en/data-sheet/SE050-DATASHEET.pdf -- the China-mirror cn.nxp.com copy still fails with a TLS cert error, but the main nxp.com copy worked). This design uses the I2C target interface only (pins 9/10) -- the ISO7816 contact and ISO14443 contactless interfaces (and their alternate I2C-controller-mode functions on pins 3/16) are not used and wired per the datasheet's own explicit 'if not used' guidance: ISO7816 IO1/IO2/CLK left n.c. (recommended), RST_N tied to VSS, both antenna pins (LA/LB) tied to VSS, VOUT left n.c. (Deep Power-down mode not used), ENA tied directly to VCC (not via a GPIO -- ESP32 GPIO budget already fully allocated), VIN tied to the same +3V3_DIGITAL rail as VCC (VIN powers the I2C pads regardless of Deep-Power-down use, per the datasheet's own VIN pin description). EP/center pad tied to GND per the datasheet's own thermal recommendation (center pad itself is 'not connected' electrically). I2C address fixed 0x48 (confirmed via NXP TechSupport community replies, checked against PN7160's 0x50/0x51 -- no collision). EP footprint dimension CORRECTED this session: fetched NXP's real SOT1969-1 package-outline PDF (nxp.com/docs/en/package-information/SOT1969-1.pdf, Issue date 23 May 2019) -- its dimension table is drawn as vector graphics with no extractable text, so the page was rendered to an image and read visually: the 'EXPOSED DIE ATTACH PAD' callout gives 1.85mm min / 1.95mm max (square, nominal ~1.90mm), body 2.9/3.0/3.1mm, pitch 0.4mm (Table 1). The previous EP1.65x1.65mm footprint was meaningfully undersized (23% below the real nominal, below even the real minimum spec) -- switched to the closest real KiCad stock footprint, EP1.85x1.85mm, which sits exactly at the real datasheet's own minimum bound (a conservative, spec-compliant choice)."
+			(at 0 31.75 0)
+			(show_name no)(do_not_autoplace no)(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "MPN" "SE050C1HQ1/Z01SCZ"
+			(at 0 31.75 0)
+			(show_name no)(do_not_autoplace no)(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(symbol "SE050C1HQ1Z01SCZ_0_1"
+			(rectangle
+				(start -20.32 24.13) (end 20.32 -16.51)
+				(stroke (width 0.254) (type default))
+				(fill (type background))
+			)
+		)
+		(symbol "SE050C1HQ1Z01SCZ_1_1"
+			(pin power_in line
+				(at -25.4 22.86 0)
+				(length 5.08)
+				(name "VCC"
+					(effects (font (size 1.016 1.016)))
+				)
+				(number "18"
+					(effects (font (size 1.016 1.016)))
+				)
+			)
+			(pin power_in line
+				(at -25.4 20.32 0)
+				(length 5.08)
+				(name "VIN"
+					(effects (font (size 1.016 1.016)))
+				)
+				(number "12"
+					(effects (font (size 1.016 1.016)))
+				)
+			)
+			(pin power_out line
+				(at -25.4 17.78 0)
+				(length 5.08)
+				(name "VOUT"
+					(effects (font (size 1.016 1.016)))
+				)
+				(number "15"
+					(effects (font (size 1.016 1.016)))
+				)
+			)
+			(pin input line
+				(at -25.4 15.24 0)
+				(length 5.08)
+				(name "ENA"
+					(effects (font (size 1.016 1.016)))
+				)
+				(number "11"
+					(effects (font (size 1.016 1.016)))
+				)
+			)
+			(pin power_in line
+				(at -25.4 12.7 0)
+				(length 5.08)
+				(name "VSS"
+					(effects (font (size 1.016 1.016)))
+				)
+				(number "19"
+					(effects (font (size 1.016 1.016)))
+				)
+			)
+			(pin bidirectional line
+				(at 25.4 22.86 180)
+				(length 5.08)
+				(name "I2C_SDA"
+					(effects (font (size 1.016 1.016)))
+				)
+				(number "9"
+					(effects (font (size 1.016 1.016)))
+				)
+			)
+			(pin input line
+				(at 25.4 20.32 180)
+				(length 5.08)
+				(name "I2C_SCL"
+					(effects (font (size 1.016 1.016)))
+				)
+				(number "10"
+					(effects (font (size 1.016 1.016)))
+				)
+			)
+			(pin bidirectional line
+				(at 25.4 17.78 180)
+				(length 5.08)
+				(name "ISO7816_IO1"
+					(effects (font (size 1.016 1.016)))
+				)
+				(number "3"
+					(effects (font (size 1.016 1.016)))
+				)
+			)
+			(pin bidirectional line
+				(at 25.4 15.24 180)
+				(length 5.08)
+				(name "ISO7816_IO2"
+					(effects (font (size 1.016 1.016)))
+				)
+				(number "16"
+					(effects (font (size 1.016 1.016)))
+				)
+			)
+			(pin input line
+				(at 25.4 12.7 180)
+				(length 5.08)
+				(name "ISO7816_CLK"
+					(effects (font (size 1.016 1.016)))
+				)
+				(number "13"
+					(effects (font (size 1.016 1.016)))
+				)
+			)
+			(pin input line
+				(at 25.4 10.16 180)
+				(length 5.08)
+				(name "ISO7816_RST_N"
+					(effects (font (size 1.016 1.016)))
+				)
+				(number "14"
+					(effects (font (size 1.016 1.016)))
+				)
+			)
+			(pin passive line
+				(at 25.4 7.62 180)
+				(length 5.08)
+				(name "ISO14443_LB"
+					(effects (font (size 1.016 1.016)))
+				)
+				(number "1"
+					(effects (font (size 1.016 1.016)))
+				)
+			)
+			(pin passive line
+				(at 25.4 5.08 180)
+				(length 5.08)
+				(name "ISO14443_LA"
+					(effects (font (size 1.016 1.016)))
+				)
+				(number "17"
+					(effects (font (size 1.016 1.016)))
+				)
+			)
+			(pin no_connect line
+				(at 25.4 2.54 180)
+				(length 5.08)
+				(name "NC"
+					(effects (font (size 1.016 1.016)))
+				)
+				(number "2"
+					(effects (font (size 1.016 1.016)))
+				)
+			)
+			(pin no_connect line
+				(at 25.4 0.0 180)
+				(length 5.08)
+				(name "NC"
+					(effects (font (size 1.016 1.016)))
+				)
+				(number "4"
+					(effects (font (size 1.016 1.016)))
+				)
+			)
+			(pin no_connect line
+				(at 25.4 -2.54 180)
+				(length 5.08)
+				(name "NC"
+					(effects (font (size 1.016 1.016)))
+				)
+				(number "5"
+					(effects (font (size 1.016 1.016)))
+				)
+			)
+			(pin no_connect line
+				(at 25.4 -5.08 180)
+				(length 5.08)
+				(name "NC"
+					(effects (font (size 1.016 1.016)))
+				)
+				(number "6"
+					(effects (font (size 1.016 1.016)))
+				)
+			)
+			(pin no_connect line
+				(at 25.4 -7.62 180)
+				(length 5.08)
+				(name "NC"
+					(effects (font (size 1.016 1.016)))
+				)
+				(number "7"
+					(effects (font (size 1.016 1.016)))
+				)
+			)
+			(pin no_connect line
+				(at 25.4 -10.16 180)
+				(length 5.08)
+				(name "NC"
+					(effects (font (size 1.016 1.016)))
+				)
+				(number "8"
+					(effects (font (size 1.016 1.016)))
+				)
+			)
+			(pin no_connect line
+				(at 25.4 -12.7 180)
+				(length 5.08)
+				(name "NC"
+					(effects (font (size 1.016 1.016)))
+				)
+				(number "20"
+					(effects (font (size 1.016 1.016)))
+				)
+			)
+			(pin power_in line
+				(at 25.4 -15.24 180)
+				(length 5.08)
+				(name "EP_THERMAL_PAD"
+					(effects (font (size 1.016 1.016)))
+				)
+				(number "21"
+					(effects (font (size 1.016 1.016)))
+				)
+			)
+		)
+	)
+	(symbol "TCA8418RTWR"
+		(pin_names (offset 0.508))
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "U"
+			(at -25.4 20.32 0)
+			(show_name no)(do_not_autoplace no)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "TCA8418RTWR"
+			(at -25.4 22.86 0)
+			(show_name no)(do_not_autoplace no)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Package_DFN_QFN:Texas_RTW_WQFN-24-1EP_4x4mm_P0.5mm_EP2.7x2.7mm"
+			(at 0 25.400000000000002 0)
+			(show_name no)(do_not_autoplace no)(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tca8418.pdf"
+			(at 0 25.400000000000002 0)
+			(show_name no)(do_not_autoplace no)(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Description" "TI TCA8418RTWR, WQFN-24 (RTW package), 4.00x4.00mm body, 0.5mm pitch, 1 exposed thermal pad -- real part+package confirmed this session directly from TI's own current datasheet (SCPS215G, Sept 2009, revised June 2018), fetched as a PDF and extracted with pdftotext -layout. Real facts used: fixed 7-bit I2C address 0x34 (datasheet Section on slave addressing, bit pattern 0110100, confirmed -- no collision with this project's other I2C devices: TPS25751=0x20, SE050=0x48, PN7160=0x50/0x51, BQ25792=0x6B). Supports up to 8 ROW x 10 COL = 80-key matrix (18 total GPIO/matrix pins) -- this design's documented 74-key Choc V2 layout (sketch_final.html) fits with 6 spare positions, using the chip's real maximum matrix size since the exact physical key-to-row/column mapping is not yet finalized (flagged separately, needs the real keyboard layout diagram). INT is open-drain, datasheet's own test-load figure gives RL=4.7k -- matched with a real external 4.7k pull-up here, same value as this project's other I2C pull-ups. RESET is active-low; datasheet's own pin description for RESET: 'connect to VCC through a pull-up resistor, if no active connection is used' -- this design ties it through a real pull-up to VCC rather than adding GPIO-driven reset control (no other requirement calls for software-controlled IC reset here)."
+			(at 0 25.400000000000002 0)
+			(show_name no)(do_not_autoplace no)(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "MPN" "TCA8418RTWR"
+			(at 0 25.400000000000002 0)
+			(show_name no)(do_not_autoplace no)(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(symbol "TCA8418RTWR_0_1"
+			(rectangle
+				(start -20.32 17.78) (end 20.32 -17.779999999999998)
+				(stroke (width 0.254) (type default))
+				(fill (type background))
+			)
+		)
+		(symbol "TCA8418RTWR_1_1"
+			(pin bidirectional line
+				(at -25.4 15.24 0)
+				(length 5.08)
+				(name "ROW7"
+					(effects (font (size 1.016 1.016)))
+				)
+				(number "1"
+					(effects (font (size 1.016 1.016)))
+				)
+			)
+			(pin bidirectional line
+				(at -25.4 12.7 0)
+				(length 5.08)
+				(name "ROW6"
+					(effects (font (size 1.016 1.016)))
+				)
+				(number "2"
+					(effects (font (size 1.016 1.016)))
+				)
+			)
+			(pin bidirectional line
+				(at -25.4 10.16 0)
+				(length 5.08)
+				(name "ROW5"
+					(effects (font (size 1.016 1.016)))
+				)
+				(number "3"
+					(effects (font (size 1.016 1.016)))
+				)
+			)
+			(pin bidirectional line
+				(at -25.4 7.62 0)
+				(length 5.08)
+				(name "ROW4"
+					(effects (font (size 1.016 1.016)))
+				)
+				(number "4"
+					(effects (font (size 1.016 1.016)))
+				)
+			)
+			(pin bidirectional line
+				(at -25.4 5.08 0)
+				(length 5.08)
+				(name "ROW3"
+					(effects (font (size 1.016 1.016)))
+				)
+				(number "5"
+					(effects (font (size 1.016 1.016)))
+				)
+			)
+			(pin bidirectional line
+				(at -25.4 2.54 0)
+				(length 5.08)
+				(name "ROW2"
+					(effects (font (size 1.016 1.016)))
+				)
+				(number "6"
+					(effects (font (size 1.016 1.016)))
+				)
+			)
+			(pin bidirectional line
+				(at -25.4 0 0)
+				(length 5.08)
+				(name "ROW1"
+					(effects (font (size 1.016 1.016)))
+				)
+				(number "7"
+					(effects (font (size 1.016 1.016)))
+				)
+			)
+			(pin bidirectional line
+				(at -25.4 -2.54 0)
+				(length 5.08)
+				(name "ROW0"
+					(effects (font (size 1.016 1.016)))
+				)
+				(number "8"
+					(effects (font (size 1.016 1.016)))
+				)
+			)
+			(pin power_in line
+				(at -25.4 -5.08 0)
+				(length 5.08)
+				(name "GND"
+					(effects (font (size 1.016 1.016)))
+				)
+				(number "19"
+					(effects (font (size 1.016 1.016)))
+				)
+			)
+			(pin input line
+				(at -25.4 -7.62 0)
+				(length 5.08)
+				(name "RESET"
+					(effects (font (size 1.016 1.016)))
+				)
+				(number "20"
+					(effects (font (size 1.016 1.016)))
+				)
+			)
+			(pin power_in line
+				(at -25.4 -10.16 0)
+				(length 5.08)
+				(name "VCC"
+					(effects (font (size 1.016 1.016)))
+				)
+				(number "21"
+					(effects (font (size 1.016 1.016)))
+				)
+			)
+			(pin bidirectional line
+				(at 25.4 15.24 180)
+				(length 5.08)
+				(name "COL0"
+					(effects (font (size 1.016 1.016)))
+				)
+				(number "9"
+					(effects (font (size 1.016 1.016)))
+				)
+			)
+			(pin bidirectional line
+				(at 25.4 12.7 180)
+				(length 5.08)
+				(name "COL1"
+					(effects (font (size 1.016 1.016)))
+				)
+				(number "10"
+					(effects (font (size 1.016 1.016)))
+				)
+			)
+			(pin bidirectional line
+				(at 25.4 10.16 180)
+				(length 5.08)
+				(name "COL2"
+					(effects (font (size 1.016 1.016)))
+				)
+				(number "11"
+					(effects (font (size 1.016 1.016)))
+				)
+			)
+			(pin bidirectional line
+				(at 25.4 7.62 180)
+				(length 5.08)
+				(name "COL3"
+					(effects (font (size 1.016 1.016)))
+				)
+				(number "12"
+					(effects (font (size 1.016 1.016)))
+				)
+			)
+			(pin bidirectional line
+				(at 25.4 5.08 180)
+				(length 5.08)
+				(name "COL4"
+					(effects (font (size 1.016 1.016)))
+				)
+				(number "13"
+					(effects (font (size 1.016 1.016)))
+				)
+			)
+			(pin bidirectional line
+				(at 25.4 2.54 180)
+				(length 5.08)
+				(name "COL5"
+					(effects (font (size 1.016 1.016)))
+				)
+				(number "14"
+					(effects (font (size 1.016 1.016)))
+				)
+			)
+			(pin bidirectional line
+				(at 25.4 0 180)
+				(length 5.08)
+				(name "COL6"
+					(effects (font (size 1.016 1.016)))
+				)
+				(number "15"
+					(effects (font (size 1.016 1.016)))
+				)
+			)
+			(pin bidirectional line
+				(at 25.4 -2.54 180)
+				(length 5.08)
+				(name "COL7"
+					(effects (font (size 1.016 1.016)))
+				)
+				(number "16"
+					(effects (font (size 1.016 1.016)))
+				)
+			)
+			(pin bidirectional line
+				(at 25.4 -5.08 180)
+				(length 5.08)
+				(name "COL8"
+					(effects (font (size 1.016 1.016)))
+				)
+				(number "17"
+					(effects (font (size 1.016 1.016)))
+				)
+			)
+			(pin bidirectional line
+				(at 25.4 -7.62 180)
+				(length 5.08)
+				(name "COL9"
+					(effects (font (size 1.016 1.016)))
+				)
+				(number "18"
+					(effects (font (size 1.016 1.016)))
+				)
+			)
+			(pin bidirectional line
+				(at 25.4 -10.16 180)
+				(length 5.08)
+				(name "SDA"
+					(effects (font (size 1.016 1.016)))
+				)
+				(number "22"
+					(effects (font (size 1.016 1.016)))
+				)
+			)
+			(pin input line
+				(at 25.4 -12.7 180)
+				(length 5.08)
+				(name "SCL"
+					(effects (font (size 1.016 1.016)))
+				)
+				(number "23"
+					(effects (font (size 1.016 1.016)))
+				)
+			)
+			(pin open_collector line
+				(at 25.4 -15.24 180)
+				(length 5.08)
+				(name "INT"
+					(effects (font (size 1.016 1.016)))
+				)
+				(number "24"
+					(effects (font (size 1.016 1.016)))
+				)
+			)
+		)
+	)
+)

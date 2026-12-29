@@ -1,0 +1,2021 @@
+(kicad_symbol_lib
+	(version 20251024)
+	(generator "kicad_symbol_editor")
+	(generator_version "10.0")
+	(symbol "ICE40UP5K-SG48I"
+	(pin_names
+		(offset 0.508)
+	)
+	(exclude_from_sim no)
+	(in_bom yes)
+	(on_board yes)
+	(in_pos_files yes)
+	(duplicate_pin_numbers_are_jumpers no)
+	(property "Reference" "U28"
+		(at -8.89 35.56 0)
+		(show_name no)
+		(do_not_autoplace no)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+	)
+	(property "Value" "ICE40UP5K-SG48I"
+		(at -8.89 33.02 0)
+		(show_name no)
+		(do_not_autoplace no)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+	)
+	(property "Footprint" "Package_DFN_QFN:QFN-48-1EP_7x7mm_P0.5mm_EP5.15x5.15mm"
+		(at 0 38.1 0)
+		(show_name no)
+		(do_not_autoplace no)
+		(hide yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Datasheet" "https://www.latticesemi.com/view_document?document_id=47955"
+		(at 0 38.1 0)
+		(show_name no)
+		(do_not_autoplace no)
+		(hide yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" "Lattice iCE40 UltraPlus FPGA, 5280 LUT, SPI-configurable, 48-QFN - RF/SDR front-end co-processor for ADC capture (new addition, not in original v2 design)"
+		(at 0 38.1 0)
+		(show_name no)
+		(do_not_autoplace no)
+		(hide yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "MPN" "ICE40UP5K-SG48I"
+		(at 0 38.1 0)
+		(show_name no)
+		(do_not_autoplace no)
+		(hide yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(symbol "ICE40UP5K-SG48I_0_1"
+		(rectangle
+			(start -7.62 31.75) (end 7.62 -31.75)
+			(stroke
+				(width 0.254)
+				(type default)
+			)
+			(fill
+				(type background)
+			)
+		)
+	)
+	(symbol "ICE40UP5K-SG48I_1_1"
+		(pin power_in line
+			(at -12.7 31.75 0)
+			(length 5.08)
+			(name "VCCIO_2"
+				(effects
+					(font
+						(size 1.016 1.016)
+					)
+				)
+			)
+			(number "1"
+				(effects
+					(font
+						(size 1.016 1.016)
+					)
+				)
+			)
+		)
+		(pin power_in line
+			(at -12.7 29.21 0)
+			(length 5.08)
+			(name "VCC"
+				(effects
+					(font
+						(size 1.016 1.016)
+					)
+				)
+			)
+			(number "5"
+				(effects
+					(font
+						(size 1.016 1.016)
+					)
+				)
+			)
+		)
+		(pin open_collector line
+			(at -12.7 26.67 0)
+			(length 5.08)
+			(name "CDONE"
+				(effects
+					(font
+						(size 1.016 1.016)
+					)
+				)
+			)
+			(number "7"
+				(effects
+					(font
+						(size 1.016 1.016)
+					)
+				)
+			)
+		)
+		(pin input line
+			(at -12.7 24.13 0)
+			(length 5.08)
+			(name "CRESET_B"
+				(effects
+					(font
+						(size 1.016 1.016)
+					)
+				)
+			)
+			(number "8"
+				(effects
+					(font
+						(size 1.016 1.016)
+					)
+				)
+			)
+		)
+		(pin tri_state line
+			(at -12.7 21.59 0)
+			(length 5.08)
+			(name "IOB_32a_SPI_SO"
+				(effects
+					(font
+						(size 1.016 1.016)
+					)
+				)
+			)
+			(number "14"
+				(effects
+					(font
+						(size 1.016 1.016)
+					)
+				)
+			)
+		)
+		(pin input line
+			(at -12.7 19.05 0)
+			(length 5.08)
+			(name "IOB_34a_SPI_SCK"
+				(effects
+					(font
+						(size 1.016 1.016)
+					)
+				)
+			)
+			(number "15"
+				(effects
+					(font
+						(size 1.016 1.016)
+					)
+				)
+			)
+		)
+		(pin input line
+			(at -12.7 16.509999999999998 0)
+			(length 5.08)
+			(name "IOB_35b_SPI_SS"
+				(effects
+					(font
+						(size 1.016 1.016)
+					)
+				)
+			)
+			(number "16"
+				(effects
+					(font
+						(size 1.016 1.016)
+					)
+				)
+			)
+		)
+		(pin input line
+			(at -12.7 13.969999999999999 0)
+			(length 5.08)
+			(name "IOB_33b_SPI_SI"
+				(effects
+					(font
+						(size 1.016 1.016)
+					)
+				)
+			)
+			(number "17"
+				(effects
+					(font
+						(size 1.016 1.016)
+					)
+				)
+			)
+		)
+		(pin power_in line
+			(at -12.7 11.43 0)
+			(length 5.08)
+			(name "VCCIO_1"
+				(effects
+					(font
+						(size 1.016 1.016)
+					)
+				)
+			)
+			(number "22"
+				(effects
+					(font
+						(size 1.016 1.016)
+					)
+				)
+			)
+		)
+		(pin power_in line
+			(at -12.7 8.89 0)
+			(length 5.08)
+			(name "VPP_2V5"
+				(effects
+					(font
+						(size 1.016 1.016)
+					)
+				)
+			)
+			(number "24"
+				(effects
+					(font
+						(size 1.016 1.016)
+					)
+				)
+			)
+		)
+		(pin power_in line
+			(at -12.7 6.350000000000001 0)
+			(length 5.08)
+			(name "VCCPLL"
+				(effects
+					(font
+						(size 1.016 1.016)
+					)
+				)
+			)
+			(number "29"
+				(effects
+					(font
+						(size 1.016 1.016)
+					)
+				)
+			)
+		)
+		(pin power_in line
+			(at -12.7 3.8099999999999987 0)
+			(length 5.08)
+			(name "VCCIO_0"
+				(effects
+					(font
+						(size 1.016 1.016)
+					)
+				)
+			)
+			(number "33"
+				(effects
+					(font
+						(size 1.016 1.016)
+					)
+				)
+			)
+		)
+		(pin power_in line
+			(at -12.7 1.2699999999999996 0)
+			(length 5.08)
+			(name "EP_GND"
+				(effects
+					(font
+						(size 1.016 1.016)
+					)
+				)
+			)
+			(number "49"
+				(effects
+					(font
+						(size 1.016 1.016)
+					)
+				)
+			)
+		)
+		(pin bidirectional line
+			(at -12.7 -1.2700000000000031 0)
+			(length 5.08)
+			(name "IOB_6a"
+				(effects
+					(font
+						(size 1.016 1.016)
+					)
+				)
+			)
+			(number "2"
+				(effects
+					(font
+						(size 1.016 1.016)
+					)
+				)
+			)
+		)
+		(pin bidirectional line
+			(at -12.7 -3.8100000000000023 0)
+			(length 5.08)
+			(name "IOB_9b"
+				(effects
+					(font
+						(size 1.016 1.016)
+					)
+				)
+			)
+			(number "3"
+				(effects
+					(font
+						(size 1.016 1.016)
+					)
+				)
+			)
+		)
+		(pin bidirectional line
+			(at -12.7 -6.350000000000001 0)
+			(length 5.08)
+			(name "IOB_8a"
+				(effects
+					(font
+						(size 1.016 1.016)
+					)
+				)
+			)
+			(number "4"
+				(effects
+					(font
+						(size 1.016 1.016)
+					)
+				)
+			)
+		)
+		(pin bidirectional line
+			(at -12.7 -8.89 0)
+			(length 5.08)
+			(name "IOB_13b"
+				(effects
+					(font
+						(size 1.016 1.016)
+					)
+				)
+			)
+			(number "6"
+				(effects
+					(font
+						(size 1.016 1.016)
+					)
+				)
+			)
+		)
+		(pin bidirectional line
+			(at -12.7 -11.43 0)
+			(length 5.08)
+			(name "IOB_16a"
+				(effects
+					(font
+						(size 1.016 1.016)
+					)
+				)
+			)
+			(number "9"
+				(effects
+					(font
+						(size 1.016 1.016)
+					)
+				)
+			)
+		)
+		(pin bidirectional line
+			(at -12.7 -13.969999999999999 0)
+			(length 5.08)
+			(name "IOB_18a"
+				(effects
+					(font
+						(size 1.016 1.016)
+					)
+				)
+			)
+			(number "10"
+				(effects
+					(font
+						(size 1.016 1.016)
+					)
+				)
+			)
+		)
+		(pin bidirectional line
+			(at -12.7 -16.509999999999998 0)
+			(length 5.08)
+			(name "IOB_20a"
+				(effects
+					(font
+						(size 1.016 1.016)
+					)
+				)
+			)
+			(number "11"
+				(effects
+					(font
+						(size 1.016 1.016)
+					)
+				)
+			)
+		)
+		(pin bidirectional line
+			(at -12.7 -19.049999999999997 0)
+			(length 5.08)
+			(name "IOB_22a"
+				(effects
+					(font
+						(size 1.016 1.016)
+					)
+				)
+			)
+			(number "12"
+				(effects
+					(font
+						(size 1.016 1.016)
+					)
+				)
+			)
+		)
+		(pin bidirectional line
+			(at -12.7 -21.590000000000003 0)
+			(length 5.08)
+			(name "IOB_24a"
+				(effects
+					(font
+						(size 1.016 1.016)
+					)
+				)
+			)
+			(number "13"
+				(effects
+					(font
+						(size 1.016 1.016)
+					)
+				)
+			)
+		)
+		(pin bidirectional line
+			(at -12.7 -24.130000000000003 0)
+			(length 5.08)
+			(name "IOB_31b"
+				(effects
+					(font
+						(size 1.016 1.016)
+					)
+				)
+			)
+			(number "18"
+				(effects
+					(font
+						(size 1.016 1.016)
+					)
+				)
+			)
+		)
+		(pin bidirectional line
+			(at 12.7 31.75 180)
+			(length 5.08)
+			(name "IOB_29b"
+				(effects
+					(font
+						(size 1.016 1.016)
+					)
+				)
+			)
+			(number "19"
+				(effects
+					(font
+						(size 1.016 1.016)
+					)
+				)
+			)
+		)
+		(pin bidirectional line
+			(at 12.7 29.21 180)
+			(length 5.08)
+			(name "IOB_25b_G3"
+				(effects
+					(font
+						(size 1.016 1.016)
+					)
+				)
+			)
+			(number "20"
+				(effects
+					(font
+						(size 1.016 1.016)
+					)
+				)
+			)
+		)
+		(pin bidirectional line
+			(at 12.7 26.67 180)
+			(length 5.08)
+			(name "IOB_23b"
+				(effects
+					(font
+						(size 1.016 1.016)
+					)
+				)
+			)
+			(number "21"
+				(effects
+					(font
+						(size 1.016 1.016)
+					)
+				)
+			)
+		)
+		(pin bidirectional line
+			(at 12.7 24.13 180)
+			(length 5.08)
+			(name "IOT_37a"
+				(effects
+					(font
+						(size 1.016 1.016)
+					)
+				)
+			)
+			(number "23"
+				(effects
+					(font
+						(size 1.016 1.016)
+					)
+				)
+			)
+		)
+		(pin bidirectional line
+			(at 12.7 21.59 180)
+			(length 5.08)
+			(name "IOT_36b"
+				(effects
+					(font
+						(size 1.016 1.016)
+					)
+				)
+			)
+			(number "25"
+				(effects
+					(font
+						(size 1.016 1.016)
+					)
+				)
+			)
+		)
+		(pin bidirectional line
+			(at 12.7 19.05 180)
+			(length 5.08)
+			(name "IOT_39a"
+				(effects
+					(font
+						(size 1.016 1.016)
+					)
+				)
+			)
+			(number "26"
+				(effects
+					(font
+						(size 1.016 1.016)
+					)
+				)
+			)
+		)
+		(pin bidirectional line
+			(at 12.7 16.509999999999998 180)
+			(length 5.08)
+			(name "IOT_38b"
+				(effects
+					(font
+						(size 1.016 1.016)
+					)
+				)
+			)
+			(number "27"
+				(effects
+					(font
+						(size 1.016 1.016)
+					)
+				)
+			)
+		)
+		(pin bidirectional line
+			(at 12.7 13.969999999999999 180)
+			(length 5.08)
+			(name "IOT_41a"
+				(effects
+					(font
+						(size 1.016 1.016)
+					)
+				)
+			)
+			(number "28"
+				(effects
+					(font
+						(size 1.016 1.016)
+					)
+				)
+			)
+		)
+		(pin bidirectional line
+			(at 12.7 11.43 180)
+			(length 5.08)
+			(name "IO_SPARE"
+				(effects
+					(font
+						(size 1.016 1.016)
+					)
+				)
+			)
+			(number "30"
+				(effects
+					(font
+						(size 1.016 1.016)
+					)
+				)
+			)
+		)
+		(pin bidirectional line
+			(at 12.7 8.89 180)
+			(length 5.08)
+			(name "IOT_42b"
+				(effects
+					(font
+						(size 1.016 1.016)
+					)
+				)
+			)
+			(number "31"
+				(effects
+					(font
+						(size 1.016 1.016)
+					)
+				)
+			)
+		)
+		(pin bidirectional line
+			(at 12.7 6.350000000000001 180)
+			(length 5.08)
+			(name "IOT_43a"
+				(effects
+					(font
+						(size 1.016 1.016)
+					)
+				)
+			)
+			(number "32"
+				(effects
+					(font
+						(size 1.016 1.016)
+					)
+				)
+			)
+		)
+		(pin bidirectional line
+			(at 12.7 3.8099999999999987 180)
+			(length 5.08)
+			(name "IOT_44b"
+				(effects
+					(font
+						(size 1.016 1.016)
+					)
+				)
+			)
+			(number "34"
+				(effects
+					(font
+						(size 1.016 1.016)
+					)
+				)
+			)
+		)
+		(pin bidirectional line
+			(at 12.7 1.2699999999999996 180)
+			(length 5.08)
+			(name "IOT_46b_G0"
+				(effects
+					(font
+						(size 1.016 1.016)
+					)
+				)
+			)
+			(number "35"
+				(effects
+					(font
+						(size 1.016 1.016)
+					)
+				)
+			)
+		)
+		(pin bidirectional line
+			(at 12.7 -1.2700000000000031 180)
+			(length 5.08)
+			(name "IOT_48b"
+				(effects
+					(font
+						(size 1.016 1.016)
+					)
+				)
+			)
+			(number "36"
+				(effects
+					(font
+						(size 1.016 1.016)
+					)
+				)
+			)
+		)
+		(pin bidirectional line
+			(at 12.7 -3.8100000000000023 180)
+			(length 5.08)
+			(name "IOT_45a_G1"
+				(effects
+					(font
+						(size 1.016 1.016)
+					)
+				)
+			)
+			(number "37"
+				(effects
+					(font
+						(size 1.016 1.016)
+					)
+				)
+			)
+		)
+		(pin bidirectional line
+			(at 12.7 -6.350000000000001 180)
+			(length 5.08)
+			(name "IOT_50b"
+				(effects
+					(font
+						(size 1.016 1.016)
+					)
+				)
+			)
+			(number "38"
+				(effects
+					(font
+						(size 1.016 1.016)
+					)
+				)
+			)
+		)
+		(pin bidirectional line
+			(at 12.7 -8.89 180)
+			(length 5.08)
+			(name "RGB0"
+				(effects
+					(font
+						(size 1.016 1.016)
+					)
+				)
+			)
+			(number "39"
+				(effects
+					(font
+						(size 1.016 1.016)
+					)
+				)
+			)
+		)
+		(pin bidirectional line
+			(at 12.7 -11.43 180)
+			(length 5.08)
+			(name "RGB1"
+				(effects
+					(font
+						(size 1.016 1.016)
+					)
+				)
+			)
+			(number "40"
+				(effects
+					(font
+						(size 1.016 1.016)
+					)
+				)
+			)
+		)
+		(pin bidirectional line
+			(at 12.7 -13.969999999999999 180)
+			(length 5.08)
+			(name "IO_SPARE"
+				(effects
+					(font
+						(size 1.016 1.016)
+					)
+				)
+			)
+			(number "41"
+				(effects
+					(font
+						(size 1.016 1.016)
+					)
+				)
+			)
+		)
+		(pin bidirectional line
+			(at 12.7 -16.509999999999998 180)
+			(length 5.08)
+			(name "IOT_51a"
+				(effects
+					(font
+						(size 1.016 1.016)
+					)
+				)
+			)
+			(number "42"
+				(effects
+					(font
+						(size 1.016 1.016)
+					)
+				)
+			)
+		)
+		(pin bidirectional line
+			(at 12.7 -19.049999999999997 180)
+			(length 5.08)
+			(name "IOT_49a"
+				(effects
+					(font
+						(size 1.016 1.016)
+					)
+				)
+			)
+			(number "43"
+				(effects
+					(font
+						(size 1.016 1.016)
+					)
+				)
+			)
+		)
+		(pin bidirectional line
+			(at 12.7 -21.590000000000003 180)
+			(length 5.08)
+			(name "IOB_3b_G6"
+				(effects
+					(font
+						(size 1.016 1.016)
+					)
+				)
+			)
+			(number "44"
+				(effects
+					(font
+						(size 1.016 1.016)
+					)
+				)
+			)
+		)
+		(pin bidirectional line
+			(at 12.7 -24.130000000000003 180)
+			(length 5.08)
+			(name "IOB_5b"
+				(effects
+					(font
+						(size 1.016 1.016)
+					)
+				)
+			)
+			(number "45"
+				(effects
+					(font
+						(size 1.016 1.016)
+					)
+				)
+			)
+		)
+		(pin bidirectional line
+			(at 12.7 -26.67 180)
+			(length 5.08)
+			(name "IOB_0a"
+				(effects
+					(font
+						(size 1.016 1.016)
+					)
+				)
+			)
+			(number "46"
+				(effects
+					(font
+						(size 1.016 1.016)
+					)
+				)
+			)
+		)
+		(pin bidirectional line
+			(at 12.7 -29.21 180)
+			(length 5.08)
+			(name "IOB_2a"
+				(effects
+					(font
+						(size 1.016 1.016)
+					)
+				)
+			)
+			(number "47"
+				(effects
+					(font
+						(size 1.016 1.016)
+					)
+				)
+			)
+		)
+		(pin bidirectional line
+			(at 12.7 -31.75 180)
+			(length 5.08)
+			(name "IOB_4a"
+				(effects
+					(font
+						(size 1.016 1.016)
+					)
+				)
+			)
+			(number "48"
+				(effects
+					(font
+						(size 1.016 1.016)
+					)
+				)
+			)
+		)
+	)
+	(embedded_fonts no)
+)
+	(symbol "ADC08100CIMTC-NOPB"
+		(pin_names
+			(offset 0.508)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "U29"
+			(at -8.89 20.32 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "ADC08100CIMTC/NOPB"
+			(at -8.89 17.78 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_SO:TSSOP-24_4.4x7.8mm_P0.65mm"
+			(at 0 22.86 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.ti.com/lit/gpn/adc08100"
+			(at 0 22.86 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "TI 8-bit 100MSPS flash ADC, parallel CMOS output - FPGA-fed ADC front-end (new addition, not in original v2 design)"
+			(at 0 22.86 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "ADC08100CIMTC/NOPB"
+			(at 0 22.86 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "ADC08100CIMTC-NOPB_0_1"
+			(rectangle
+				(start -7.62 16.51) (end 7.62 -16.51)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+		)
+		(symbol "ADC08100CIMTC-NOPB_1_1"
+			(pin power_in line
+				(at -12.7 16.51 0)
+				(length 5.08)
+				(name "VA"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at -12.7 13.970000000000002 0)
+				(length 5.08)
+				(name "AGND"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at -12.7 11.430000000000001 0)
+				(length 5.08)
+				(name "VRT"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at -12.7 8.89 0)
+				(length 5.08)
+				(name "VA"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(number "4"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at -12.7 6.350000000000001 0)
+				(length 5.08)
+				(name "AGND"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(number "5"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at -12.7 3.8100000000000023 0)
+				(length 5.08)
+				(name "VIN"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(number "6"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at -12.7 1.2700000000000014 0)
+				(length 5.08)
+				(name "VIN_GND"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(number "7"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at -12.7 -1.2699999999999996 0)
+				(length 5.08)
+				(name "AGND"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(number "8"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at -12.7 -3.8099999999999987 0)
+				(length 5.08)
+				(name "VRM"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(number "9"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at -12.7 -6.349999999999998 0)
+				(length 5.08)
+				(name "VRB"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(number "10"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at -12.7 -8.889999999999997 0)
+				(length 5.08)
+				(name "AGND"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(number "11"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at -12.7 -11.43 0)
+				(length 5.08)
+				(name "VA"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(number "12"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at -12.7 -13.969999999999999 0)
+				(length 5.08)
+				(name "DR_GND"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(number "17"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at -12.7 -16.51 0)
+				(length 5.08)
+				(name "DR_VD"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(number "18"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+			(pin output line
+				(at 12.7 16.51 180)
+				(length 5.08)
+				(name "D0"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(number "13"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+			(pin output line
+				(at 12.7 13.970000000000002 180)
+				(length 5.08)
+				(name "D1"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(number "14"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+			(pin output line
+				(at 12.7 11.430000000000001 180)
+				(length 5.08)
+				(name "D2"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(number "15"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+			(pin output line
+				(at 12.7 8.89 180)
+				(length 5.08)
+				(name "D3"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(number "16"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+			(pin output line
+				(at 12.7 6.350000000000001 180)
+				(length 5.08)
+				(name "D4"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(number "19"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+			(pin output line
+				(at 12.7 3.8100000000000023 180)
+				(length 5.08)
+				(name "D5"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(number "20"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+			(pin output line
+				(at 12.7 1.2700000000000014 180)
+				(length 5.08)
+				(name "D6"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(number "21"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+			(pin output line
+				(at 12.7 -1.2699999999999996 180)
+				(length 5.08)
+				(name "D7"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(number "22"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at 12.7 -3.8099999999999987 180)
+				(length 5.08)
+				(name "PD"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(number "23"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at 12.7 -6.349999999999998 180)
+				(length 5.08)
+				(name "CLK"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(number "24"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+	(symbol "MCP1700x-120xxTT"
+		(pin_names
+			(offset 0.254)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "U30"
+			(at -3.81 8.255 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "MCP1700T-1202E/TT"
+			(at 0 8.255 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+			(at 0 10.795 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "http://ww1.microchip.com/downloads/en/DeviceDoc/20001826D.pdf"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "250mA LDO, 1.2V fixed output, SOT-23 - new FPGA core/PLL supply (not in original v2 design)"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "MCP1700T-1202E/TT"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "MCP1700x-120xxTT_0_1"
+			(rectangle
+				(start -5.08 1.905) (end 5.08 -5.08)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+		)
+		(symbol "MCP1700x-120xxTT_1_1"
+			(pin power_in line
+				(at 0 -7.62 90)
+				(length 2.54)
+				(name "GND"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+			(pin power_out line
+				(at 7.62 0 180)
+				(length 2.54)
+				(name "VO"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at -7.62 0 0)
+				(length 2.54)
+				(name "VI"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+	(symbol "SIM8051-6-0-14-01-A"
+		(pin_names
+			(offset 0.254)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "J"
+			(at 0 5.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SIM8051-6-0-14-01-A"
+			(at 0 -5.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "nexus_v3_support:SIM8051-6-0-14-01-A"
+			(at 0 -6.35 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://gct.co/files/drawings/SIM8051.pdf"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "GCT SIM8051 series nano-SIM push-pull connector, 6-contact, no card-detect switch. ISO-7816 pinout: C1=VCC, C2=RST, C3=CLK, C5=GND, C6=Vpp, C7=I/O (C4/C8 unused by design). Confirmed via GCT's own official drawing (gct.co/connector/sim8051, fetched 2026-12-23). Footprint nexus_v3_support:SIM8051-6-0-14-01-A pixel-measured directly from GCT's own 'Recommended PCB Layout' drawing, cross-validated two independent ways (see footprint description), including the connector's two shield/ground tab pads (MP1/MP2, no schematic pin -- mechanical/EMI only)."
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "SIM8051-6-0-14-01-A"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "SIM8051-6-0-14-01-A_0_1"
+			(rectangle
+				(start -5.08 3.81) (end 5.08 -3.81)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+		)
+		(symbol "SIM8051-6-0-14-01-A_1_1"
+			(pin power_in line
+				(at -7.62 2.54 0)
+				(length 2.54)
+				(name "VCC"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(number "C1"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -7.62 0 0)
+				(length 2.54)
+				(name "RST"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(number "C2"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -7.62 -2.54 0)
+				(length 2.54)
+				(name "CLK"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(number "C3"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at 7.62 2.54 180)
+				(length 2.54)
+				(name "GND"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(number "C5"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 7.62 0 180)
+				(length 2.54)
+				(name "Vpp"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(number "C6"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at 7.62 -2.54 180)
+				(length 2.54)
+				(name "IO"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(number "C7"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+	(symbol "TPD4E101"
+		(pin_names
+			(offset 0.254)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "U"
+			(at 0 6.35 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TPD4E101"
+			(at 0 -6.35 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "nexus_v3_support:TPD4E101_X2SON-4"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tpd4e101.pdf"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "TI TPD4E101 4-channel bidirectional low-capacitance ESD/TVS protection diode array, X2SON-4 (DPW) package, 0.8x0.8mm. 4.8pF typical I/O capacitance (TI datasheet SLVSBG0E), IEC 61000-4-2 Level 4 (+-15kV contact/air-gap). TI's own datasheet explicitly lists SIM card interfaces as an application and includes a SIM-card typical-application schematic. All 4 I/O channels (pins 1-4) are electrically identical/symmetric per the datasheet's own pin table -- channel assignment order (to USIM_VDD/RST/CLK/DATA) is not electrically significant. Pin 5 = GND, connected to the package's center exposed pad (confirmed via the datasheet's own pin configuration diagram, fetched 2026-12-24). Footprint nexus_v3_support:TPD4E101_X2SON-4 pixel-measured directly from TI's own datasheet 'Example Board Layout' page, cross-validated against the page's own printed dimension labels (see footprint description)."
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "TPD4E101DPWR"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "TPD4E101_0_1"
+			(rectangle
+				(start -2.54 5.08) (end 2.54 -5.08)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+		)
+		(symbol "TPD4E101_1_1"
+			(pin passive line
+				(at -5.08 3.81 0)
+				(length 2.54)
+				(name "CH1"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -5.08 1.27 0)
+				(length 2.54)
+				(name "CH2"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -5.08 -1.27 0)
+				(length 2.54)
+				(name "CH3"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -5.08 -3.81 0)
+				(length 2.54)
+				(name "CH4"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(number "4"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at 0 -7.62 90)
+				(length 2.54)
+				(name "GND"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(number "5"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+)

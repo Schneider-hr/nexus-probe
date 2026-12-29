@@ -1,0 +1,7 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "CM5IO")(type "KiCad")(uri "${KIPRJMOD}/libs/CM5IO.pretty")(options "")(descr "Official Raspberry Pi CM5IO reference footprints"))
+	(lib (name "nexus_modules")(type "KiCad")(uri "${KIPRJMOD}/libs/nexus_modules.pretty")(options "")(descr "Reused from v2 4-layer board: CC1101_Module footprint"))
+	(lib (name "nexus_v3_support")(type "KiCad")(uri "${KIPRJMOD}/libs/nexus_v3_support.pretty")(options "")(descr "New v3 support-subsystem footprints added this session: hand-estimated Murata LXES1U DFN-2 TVS land pattern (NOT vendor-verified, see footprint description), see sheet status notes for sourcing"))
+	(lib (name "BG77LA-64-SGNS")(type "KiCad")(uri "${KIPRJMOD}/libs/BG77LA-64-SGNS.pretty")(options "")(descr "Quectel BG77LA-64-SGNS 94-pad LGA footprint, SnapEDA-sourced, 2026-12-23 -- pad span (10.9mm x 12.9mm) and 0.7mm pad diameter independently cross-checked against Quectel's own dimensioned Figure 36 'Recommended Footprint' drawing before use"))
+)
